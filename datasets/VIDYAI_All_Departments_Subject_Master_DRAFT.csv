@@ -1,0 +1,496 @@
+﻿Branch Code,Branch Name,Semester,Sequence in Syllabus,Subject Code,Subject Name,Subject Type,Slot Mapping Status,Transcription Notes,Catalogue Completeness
+AIT,Information Technology,1-1,1,20IT101/MA01,Linear Algebra and Ordinary Differential Equations,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,2,20IT102/CY01,Engineering Chemistry,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,3,20IT103/EE01,Basic Electrical & Electronics Engineering,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,4,20ITL101/MEL01,Engineering Graphics,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,5,20ITL102/CYL01,Chemistry Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,6,20ITL103/EEL01,Basic Electrical & Electronics Engineering Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,7,20ITL104,IT Workshop,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-1,8,20IT104/MC01,Environmental Studies,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,1,20IT201/MA02,Numerical Methods and Advanced Calculus,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,2,20IT202/PH03,Semiconductor Physics and Nano Materials,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,3,20IT203/EL01,Communicative English,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,4,20IT204/CS01,Programming for Problem Solving,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,5,20IT205/CC01,Digital Logic Design,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,6,20IT206/CC02,Discrete Mathematics,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,7,20ITL201/PHL02,Semiconductor Physics Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,8,20ITL202/ELL01,English Communication Skills Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,1-2,9,20ITL203/CSL01,Programming for Problem Solving Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,1,20IT301,Microprocessors & Microcontrollers,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,2,20IT302/CC03,Data Structures,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,3,20IT303/CC04,Object Oriented Programming,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,4,20IT304/CC05,Operating Systems,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,5,20IT305/CC06,Computer Organization,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,6,20IT306/EL02,Technical English,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,7,20ITL301/SOC1,Linux Essentials,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,8,20ITL302/CC07,Data Structures Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-1,9,20ITL303/CC08,Object Oriented Programming Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,1,20IT401/MA03,Probability and Statistics,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,2,20IT402/CC09,Web Technologies,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,3,20IT403/CC10,Database Management Systems,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,4,20IT404/CC11,Design and Analysis of Algorithms,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,5,20ITL401/SOC2,Python Programming,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,6,20ITL402/CC12,Web Technologies Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,7,20ITL403/CC13,RDBMS Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,2-2,8,20IT405/MC02,Professional Ethics & Human Values,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,1,20IT501/CC14,Automata Theory & Formal Languages,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,2,20IT502/CC15,Computer Networks,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,3,20IT503/CC16,Software Engineering,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,4,20IT504/PE1,Professional Elective-I,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,5,20IT505/JO1,Job Oriented Elective-I,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,6,20ITL501/SOC3,Soft Skills,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,7,20ITL502/CC17,Software Engineering Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,8,20ITL503/JOL1,Job Oriented Elective Lab - I,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,9,20ITL504/INT01,Summer Internship,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-1,10,20IT506/MC04,Essence of Indian Traditional Knowledge,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,1,20IT601/CC18,Compiler Design,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,2,20IT602/CC19,Machine Learning,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,3,20IT603/CC20,Cryptography & Network Security,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,4,20IT604/PE2,Professional Elective - II,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,5,20IT605/JO2,Job Oriented Elective - II,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,6,20ITL601/SOC4,Full Stack Development,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,7,20ITL602/CC21,Machine Learning Lab,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,8,20ITL603/JOL2,Job Oriented Elective Lab - II,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AIT,Information Technology,3-2,9,20IT606/MC03,Indian Constitution,Not specified in source draft,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,1,20EC101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,2,20EC102/PH01,Waves and Modern Physics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,3,20EC103/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,4,20EC104/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,5,20ECL101/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,6,20ECL102,Hardware Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,7,20ECL103/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-1,8,20EC105/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,1,20EC201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,2,20EC202,Basic Instrumentation,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,3,20EC203/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,4,20EC204/CS02,Programming with C++,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,5,20EC205,Circuit Theory,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,6,20EC206,Fundamentals of Digital Electronics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,7,20ECL201/PHL01,Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,8,20ECL202/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,1-2,9,20ECL203/CSL02,Programming with C++ Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,1,20EC301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,2,20EC302,Signals & Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,3,20EC303,Electronic Devices & Circuits,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,4,20EC304,Electro Magnetic Field Theory,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,5,20EC305,Digital Logic Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,6,20EC306/SOC1,Data Structures using Python,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,7,20ECL301,Data Structures using Python Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,8,20ECL302,Electronic Devices Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,9,20ECL303,Signals & Systems Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-1,10,20EC307/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,1,20EC401/MA04,Complex Analysis and Special Functions,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,2,20EC402,Electronic Circuit Analysis,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,3,20EC403,EM Waves and Transmission Lines,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,4,20EC404,Analog Communication,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,5,20EC405/SOC2,Microprocessor and Microcontroller,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,6,20EC406/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,7,20ECL401,Electronic Circuits Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,8,20ECL402,Digital Logic Design Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,9,20ECL403,Microprocessor and Microcontroller Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,2-2,10,20CSM4B,Operating Systems [Minor],MINOR,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,1,20EC501,Linear Integrated Circuits,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,2,20EC502,Antennas and Wave Propagation,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,3,20EC503,Digital Communication,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,4,20EC504/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,5,20EC505/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,6,20ECL501/SOC3,Machine Learning,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,7,20ECL502,Analog & Digital Communications Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,8,20ECL503,Linear Integrated Circuits Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,9,20ECL504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,10,20EC506/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-1,11,20CSM5E,Database Management Systems [Minor],MINOR,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,1,20EC601,VLSI Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,2,20EC602,Linear Control Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,3,20EC603,Digital Signal Processing,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,4,20EC604/SOC4,Internet of Things,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,5,20EC605/JO2,Job Oriented Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,6,20EC606/PE2,Professional Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,7,20ECL601,Digital Signal Processing Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,8,20ECL602,Internet of Things Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,9,20ECL603,VLSI Design Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,10,20EC607/MC02,Professional Ethics and Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEC,Electronics and Communication Engineering,3-2,11,20CSM6G,Web Application Programming [Minor],MINOR,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,1,20EE101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,2,20EE102/PH01,Waves and Modern Physics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,3,20EE103/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,4,20EEL101/MEL01,Engineering Graphics,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,5,20EEL102/PHL01,Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,6,20EEL103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,7,20EEL104/MEL02,Workshop Practice,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-1,8,20EE104/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,1,20EE201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,2,20EE202/PH03,Semiconductor Physics & Nano Materials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,3,20EE203/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,4,20EE204/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,5,20EE205,Circuit Theory,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,6,20EE206/CE02,Engineering Mechanics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,7,20EEL201/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,8,20EEL202,Circuit Theory Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,1-2,9,20EEL203/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,1,20EE301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,2,20EE302,Network Analysis,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,3,20EE303,Electro Magnetic Fields,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,4,20EE304,DC Machines & Transformers,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,5,20EE305/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,6,20EEL301/SOC1,Software Tools to Electrical Engineering,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,7,20EEL302,Measurement & Instrumentation Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,8,20EEL303/IT01,Data Structures and Algorithms Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-1,9,20EE306/MC02,Professional Ethics and Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,1,20EE401,Analog Electronics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,2,20EE402,Digital Electronics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,3,20EE403,Induction Motors and Synchronous Machines,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,4,20EE404,Signals & Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,5,20EE405,Generation and Transmission,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,6,20EEL401/SOC2,Python,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,7,20EEL402,Analog and Digital Electronics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,8,20EEL403,DC Machines and Transformers Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,2-2,9,20EEL404/ELL02,Soft Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,1,20EE501,Micro Processor and Microcontroller,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,2,20EE502,Power System Analysis,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,3,20EE503,Control Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,4,20EE504,Power Electronics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,5,20EE505/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,6,20EEL501/SOC3,Applications of IOT in Electrical Engineering,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,7,20EEL502,Microprocessor and Microcontroller Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,8,20EEL503,Induction Motors & Synchronous Machines Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,9,20EEL504,Control Systems Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,10,20EEL505/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-1,11,20EE506/MC03,India Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,1,20EE601,Power System Protection,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,2,20EE602/PE2,Professional Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,3,20EE603/PE3,Professional Elective - III,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,4,20EE604/JO1,Job Oriented Elective - I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,5,20EE605/JO2,Job Oriented Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,6,20EEL601/SOC4,Electrical CAD Design,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,7,20EEL602,Power Electronics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,8,20EEL603,Power Systems Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,9,20EEL604,Electronics Design Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AEE,Electrical and Electronics Engineering,3-2,10,20EE606/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,1,20DS101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,2,20DS102/PH03,Semiconductor Physics and Nanomaterials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,3,20DS103/EE01,Basic Electrical & Electronics Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,4,20DS104/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,5,20DS105/CS03,Introduction to Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,6,20DSL101/PHL02,Semiconductor Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,7,20DSL102/EEL01,Basic Electrical & Electronics Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-1,8,20DSL103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,1,20DS201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,2,20DS202/PH03,Semiconductor Physics & Nano Materials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,3,20DS203/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,4,20DS204/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,5,20DS205,Circuit Theory,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,6,20DS206/CC02,Discrete Mathematics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,7,20DSL201/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,8,20DSL202/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,9,20DSL203/CSL03,Computer Fundamentals Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,1-2,10,20DS206/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,VERIFY: screenshot appears to repeat base code 20DS206 already used for Discrete Mathematics,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,1,20DS301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,2,20DS302/CC03,Data Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,3,20DS303/CC04,Object Oriented Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,4,20DS304/CC05,Operating Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,5,20DS305/CC06,Computer Organization,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,6,20DSL301/SOC1,Python Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,7,20DSL302/CC07,Data Structures Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,8,20DSL303/CC08,Object Oriented Programming Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-1,9,20DC306/MC02,Professional Ethics & Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,"VERIFY: screenshot appears to show 20DC306 (DC), not 20DS306",Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,1,20DS401/MA06,Mathematical Foundations for Data Sciences,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,2,20DS402/CC09,Web Technologies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,3,20DS403/CC10,Database Management Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,4,20DS404/CC11,Design and Analysis of Algorithms,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,5,20DS405/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,6,20DSL401/SOC2,R Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,7,20DSL402/CC12,Web Technologies Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,2-2,8,20DSL403/CC13,RDBMS Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,1,20DS501/CC14,Automata Theory & Formal Languages,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,2,20DS502/CC15,Computer Networks,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,3,20DS503/CC16,Software Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,4,20DS504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,5,20DS505/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,6,20DSL501/SOC3,Soft Skills,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,7,20DSL502/CC17,Software Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,8,20DSL503/JOL1,Job Oriented Elective Lab - I,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,9,20DSL504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-1,10,20DS506/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,1,20DS601/CC18,Compiler Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,2,20DS602/CC19,Machine Learning,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,3,20DS603/CC20,Cryptography & Network Security,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,4,20DS604/PE2,Professional Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,5,20DS605/JO2,Job Oriented Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,6,20DSL601/SOC4,Full Stack Development,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,7,20DSL602/CC21,Machine Learning Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,8,20DSL603/JOL2,Job Oriented Elective Lab - II,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ADS,Data Science,3-2,9,20DS606/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,1,20CS101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,2,20CS102/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,3,20CS103/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,4,20CS104/CS03,Introduction to Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,5,20CSL101/CSL03,Computer Fundamentals Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,6,20CSL102/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,7,20CSL103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-1,8,20CS105/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,1,20CS201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,2,20CS202/PH03,Semiconductor Physics and Nano Materials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,3,20CS203/EE01,Basic Electrical & Electronics Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,4,20CS204/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,5,20CS205/CC01,Digital Logic Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,6,20CS206/CC02,Discrete Mathematics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,7,20CSL201/PHL02,Semiconductor Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,8,20CSL202/EEL01,Basic Electrical & Electronics Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,1-2,9,20CSL203/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,1,20CS301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,2,20CS302/CC03,Data Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,3,20CS303/CC04,Object Oriented Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,4,20CS304/CC05,Operating Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,5,20CS305/CC06,Computer Organization,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,6,20CSL301/SOC1,Linux Essentials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,7,20CSL302/CC07,Data Structures Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,8,20CSL303/CC08,Object Oriented Programming Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-1,9,20CS306/MC02,Professional Ethics & Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,1,20CS401,Microprocessor & Microcontrollers,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,2,20CS402/CC09,Web Technologies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,3,20CS403/CC10,Database Management Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,4,20CS404/CC11,Design and Analysis of Algorithms,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,5,20CS405/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,6,20CSL401/SOC2,Python Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,7,20CSL402/CC12,Web Technologies Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,2-2,8,20CSL403/CC13,RDBMS Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,1,20CS501/CC14,Automata Theory & Formal Languages,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,2,20CS502/CC15,Computer Networks,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,3,20CS503/CC16,Software Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,4,20CS504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,5,20CS505/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,6,20CSL501/SOC3,Soft Skills,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,7,20CSL502/CC17,Software Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,8,20CSL503/JOL1,Job Oriented Elective Lab - I,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,9,20CSL504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-1,10,20CS506/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,1,20CS601/CC18,Compiler Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,2,20CS602/CC19,Machine Learning,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,3,20CS603/CC20,Cryptography & Network Security,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,4,20CS604/PE2,Professional Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,5,20CS605/JO2,Job Oriented Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,6,20CSL601/SOC4,Full Stack Development,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,7,20CSL602/CC21,Machine Learning Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,8,20CSL603/JOL2,Job Oriented Elective Lab - II,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACS,Computer Science Engineering,3-2,9,20CS606/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,1,20CB101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,2,20CB102/PH03,Semiconductor Physics and Nanomaterials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,3,20CB103/EE01,Basic Electrical & Electronics Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,4,20CB104/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,5,20CB105/CS03,Introduction to Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,6,20CBL101/PHL02,Semiconductor Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,7,20CBL102/EEL01,Basic Electrical & Electronics Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-1,8,20CBL103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,1,20CB201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,2,20CB202/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,3,20CB203/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,4,20CB204/CC01,Digital Logic Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,5,20CB205/CC02,Discrete Mathematics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,6,20CBL201/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,7,20CBL202/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,8,20CBL203/CSL03,Computer Fundamentals Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,1-2,9,20CB206/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,1,20CB301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,2,20CB302/CC03,Data Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,3,20CB303/CC04,Object Oriented Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,4,20CB304/CC05,Operating Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,5,20CB305/CC06,Computer Organization,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,6,20CBL301/SOC1,Python Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,7,20CBL302/CC07,Data Structures Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,8,20CBL303/CC08,Object Oriented Programming Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-1,9,20CB306/MC02,Professional Ethics & Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,1,20CB401/MA04,Mathematical Foundations for Cyber Security,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,2,20CB402/CC09,Web Technologies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,3,20CB403/CC10,Database Management Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,4,20CB404/CC11,Design and Analysis of Algorithms,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,5,20CB405/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,6,20CBL401/SOC2,Kali Linux Virtual Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,7,20CBL402/CC12,Web Technologies Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,2-2,8,20CBL403/CC13,RDBMS Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,1,20CB501/CC14,Automata Theory & Formal Languages,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,2,20CB502/CC15,Computer Networks,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,3,20CB503/CC16,Software Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,4,20CB504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,5,20CB505/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,6,20CBL501/SOC3,Soft Skills,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,7,20CBL502/CC17,Software Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,8,20CBL503/JOL1,Job Oriented Elective Lab-I,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,9,20CBL504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-1,10,20CB506/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,1,20CB601/CC18,Compiler Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,2,20CB602/CC19,Machine Learning,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,3,20CB603/CC20,Cryptography & Network Security,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,4,20CB604/PE2,Professional Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,5,20CB605/JO2,Job Oriented Elective - II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,6,20CBL601/SOC4,Full Stack Development,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,7,20CBL602/CC21,Machine Learning Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,8,20CBL603/JOL2,Job Oriented Elective Lab - II,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACB,Cyber Security,3-2,9,20CB606/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,1,22CM101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,2,22CM102/PH03,Semiconductor Physics and Nanomaterials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,3,22CM103/EE01,Basic Electrical & Electronics Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,4,22CM104/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,5,22CM105/CS03,Introduction to Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,6,22CML101/PHL02,Semiconductor Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,7,22CML102/EEL01,Basic Electrical & Electronics Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-1,8,22CML103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,1,22CM201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,2,22CM202/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,3,22CM203/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,4,22CM204/CC01,Digital Logic Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,5,22CM205/CC02,Discrete Mathematics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,6,22CML201/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,7,22CML202/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,8,22CML203/CSL03,Computer Fundamentals Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,1-2,9,22CM206/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,1,22CM301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,2,22CM302/CC03,Data Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,3,22CM303/CC04,Object Oriented Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,4,22CM304/CC05,Operating Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,5,22CM305/CC06,Computer Organization,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,6,22CML301/SOC1,Basics of Python,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,7,22CML302,Probability & Statistics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,8,22CML303/CC07,Data Structures Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,9,22CML304/CC08,Object Oriented Programming Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-1,10,22CM306/MC02,Professional Ethics & Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,1,22CM401,Artificial Intelligence,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,2,22CM402/CC09,Web Technologies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,3,22CM403/CC10,Database Management Systems,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,4,22CM404/CC11,Design and Analysis of Algorithms,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,5,22CM405/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,6,22CML401/SOC2,Advanced Python Programming,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,7,22CML402/CC12,Web Technologies Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,8,22CML403/CC13,RDBMS Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,2-2,9,22CM404,Artificial Intelligence Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,VERIFY: screenshot appears to repeat code 22CM404 used for Design and Analysis of Algorithms,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,1,22CM501,Machine Learning,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,2,22CM502,Computer Networks,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,3,22CM503,Data Warehousing & Data Mining,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,4,22CM504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,5,22CM505/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,6,22CML501/SOC3,Soft Skills,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,7,22CML502,Machine Learning Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,8,22CML503,Job Oriented Elective-I Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,9,22CML504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-1,10,22CM506/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,1,22CM601,Automata Theory & Compiler Design,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,2,22CM602,Deep Learning Techniques,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,3,22CM603,Natural Language Processing,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,4,22CM604/PE2,Professional Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,5,22CM605/JO2,Job Oriented Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,6,22CML601/SOC4,DevOps,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,7,22CML602,Deep Learning Techniques Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,8,22CML603,Natural Language Processing Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,9,22CML604/JOL2,Big Data Analytics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+ACM,Artificial Intelligence and Machine Learning,3-2,10,22CM606/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,1,20ME101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,2,20ME102/PH01,Advanced Optics and Material Testing,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,3,20ME103/EE01,Basic Electrical & Electronics Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,4,20ME104,Engineering Mechanics-I,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,5,20ME105/CS01,Programming for Problem Solving,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,6,20MEL101/PHL01,Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,7,20MEL102/EEL01,Basic Electrical & Electronics Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-1,8,20MEL103/CSL01,Programming for Problem Solving Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,1,20ME201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,2,20ME202/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,3,20ME203/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,4,20ME204,Engineering Mechanics-II,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,5,20MEL201/MEL01,Engineering Graphics,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,6,20MEL202/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,7,20MEL203/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,8,20MEL204/MEL02,Workshop Practice,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,1-2,9,20ME205/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,1,20ME301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,2,20ME302,Basic Manufacturing Processes,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,3,20ME303,Strength of Materials,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,4,20ME304,Engineering Thermodynamics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,5,20ME305,Fluid Mechanics & Hydraulic Machines,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,6,20MEL301,Machine Drawing Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,7,20MEL302,SM & FM Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,8,20MEL303,Basic Manufacturing Process Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,9,20MEL304/SOC1,Pneumatic & Hydraulic Drives Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,VERIFY: screenshot text appears close to 20MEL304/SOC1; confirm exact prefix,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-1,10,20ME306/MC02,Professional Ethics and Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,1,20ME401,Materials Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,2,20ME402,Metal Cutting & Machine Tools,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,3,20ME403,Kinematics of Machines,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,4,20ME404,Applied Thermodynamics,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,5,20ME405,Industrial Engineering & Management,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,6,20MEL401,Modelling Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,7,20MEL402,Fuels & Oil Testing Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,8,20MEL403,Machine Shop Practice,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,2-2,9,20MEL404/SOC2,Sensorics & PLC Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,1,20ME501,Dynamics of Machines,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,2,20ME502,Design of Machine Elements,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,3,20ME503,Manufacturing Technology,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,4,20ME504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,5,20MEL501/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,6,20MEL502,IC Engines Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,7,20MEL503,Design and Metrology Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,8,20MEL504/SOC3,Internet of Things,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,9,20MEL505/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-1,10,20ME505/MC05,Design Thinking & Product Innovation,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,1,20ME601,CAD/CAM,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,2,20ME602,Design of Transmission Elements,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,3,20ME603,Heat Transfer,CORE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,4,20ME604/PE2,Professional Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,5,20MEL601/JO2,Job Oriented Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,6,20MEL602,Heat Transfer Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,7,20MEL603,CAE Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,8,20MEL605,CAM Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,9,20MEL605/SOC4,Soft Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,VERIFY: appears to repeat 20MEL605 used for CAM Lab; confirm whether this should be 20MEL604/SOC4,Six-semester draft; slot mapping pending
+AME,Mechanical Engineering,3-2,10,20ME605/MC04,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,VERIFY: confirm code; screenshot appears to show 20ME605/MC04,Six-semester draft; slot mapping pending
+ACE,Civil Engineering,1-1,1,20CE101/MA01,Linear Algebra and Ordinary Differential Equations,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,2,20CE102/PH02,Advanced Optics and Material Testing,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,3,20CE103,Introduction to Civil Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,4,20CE104/EL01,Communicative English,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,5,20CE105/EM01,Electrical Technology & Mechanical Technology,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,6,20CEL101/CSL04,Computer Programming Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,7,20CEL102/PHL01,Physics Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-1,8,20CEL103/ELL01,English Communication Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,1,20CE201/MA02,Numerical Methods and Advanced Calculus,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,2,20CE202/CY01,Engineering Chemistry,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,3,20CE203,Engineering Mechanics,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,4,20CE204,"Building Materials, Planning and Construction",CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,5,20CEL201/MEL01,Engineering Graphics,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,6,20CEL202/CYL01,Chemistry Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,7,20CEL203/MEL02,Workshop Practice,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,1-2,8,20CE205/MC01,Environmental Studies,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,1,20CE301/MA03,Probability & Statistics,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,2,20CE302,Surveying,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,3,20CE303,Solid Mechanics,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,4,20CE304,Concrete Technology,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,5,20CE305,Fluid Mechanics,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,6,20CEL301/SOC1,MATLAB Programming for Civil Engineers,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,7,20CEL302,Building Drawing Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,8,20CEL303,Engineering Geology Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,9,20CEL304,Surveying Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-1,10,20CE306/MC02,Professional Ethics & Human Values,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,1,20CE401/EL02,Technical English,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,2,20CE402,Environmental Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,3,20CE403,Mechanics of Materials,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,4,20CE404,Hydraulics & Hydraulic Machines,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,5,20CE405,Soil Mechanics,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,6,20CEL401/SOC2,Soft Skills Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,7,20CEL402,Environmental Engineering Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,8,20CEL403,H & HM Lab,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,2-2,9,20CEL404,Materials Testing Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,1,20CE501,Structural Analysis,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,2,20CE502,Foundation Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,3,20CE503,Design of Concrete Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,4,20CE504/PE1,Professional Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,5,20CE505/JO1,Job Oriented Elective-I,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,6,20CEL501/SOC3,BIM,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,7,20CEL502,Geo Technical Engineering Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,8,20CEL503,Python Programming Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,9,20CEL504/INT01,Summer Internship,INTERNSHIP,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-1,10,20CE506/MC03,Indian Constitution,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,1,20CE601,Design of Steel Structures,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,2,20CE602,Water Resource Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,3,20CE603,Highway Engineering,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,4,20CE604/PE2,Professional Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,5,20CE605/JO2,Job Oriented Elective-II,ELECTIVE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,6,20CEL601/SOC4,Geographical Information System,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,7,20CEL602,Advanced Surveying Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,8,20CEL603,Structural Analysis Design And Detailing Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,9,20CEL604,Transportation Engineering Laboratory,LAB,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending
+ACE,Civil Engineering,3-2,10,20CE606/MC04,Essence of Indian Traditional Knowledge,CORE,VERIFY against combined CSV CR/GP slot before database import,,All six semesters supplied; slot mapping pending

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>Student Registration | VIDYAI</title>
+<style>
+:root{--navy:#102653;--blue:#2457a7;--line:#d5deeb;--ink:#172b4d;--muted:#64748b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:30px 16px;display:grid;place-items:center;font-family:Inter,"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#102653,#2457a7 58%,#8ab1e5);color:var(--ink)}
+.card{width:min(100%,560px);padding:34px 38px;background:#fff;border:1px solid #ffffffaa;border-radius:25px;box-shadow:0 28px 80px #061b3f55}
+.brand{text-align:center;margin-bottom:24px}.brand img{width:58px;height:58px;object-fit:contain;padding:5px;border-radius:16px;background:#f1f5fb}.brand h1{margin:8px 0 2px;color:var(--blue);font-size:25px}.brand p{margin:0;color:var(--muted);font-size:13px}
+h2{text-align:center;margin:0 0 6px;font-size:23px;color:#14294d}.sub{text-align:center;color:#718096;font-size:13px;margin:0 0 22px}
+.field{margin:14px 0;position:relative}.field label{display:block;margin:0 0 7px;font-size:13px;font-weight:750;color:#263b5c}
+.field input,.field select{width:100%;height:47px;padding:0 14px;border-radius:11px;border:1px solid var(--line);background:#fbfdff;color:var(--ink);font:inherit;font-size:14px}
+.field input:focus,.field select:focus{outline:none;border-color:#3973c9;box-shadow:0 0 0 4px #3973c91c}
+.field input:disabled{background:#f1f4f8;color:#8a96a7;cursor:not-allowed}
+.field-help{display:block;margin-top:6px;color:#74839a;font-size:11px;line-height:1.5}
+.suggestions{display:none;position:absolute;z-index:20;top:calc(100% + 5px);left:0;right:0;max-height:220px;overflow-y:auto;padding:6px;background:#fff;border:1px solid #d7e2f0;border-radius:12px;box-shadow:0 12px 28px rgba(16,38,83,.16)}
+.suggestions.open{display:block}
+.suggestion-item{display:block;width:100%;padding:10px 12px;border:0;border-radius:8px;background:#fff!important;box-shadow:none!important;color:#203858!important;text-align:left;font-size:13px;font-weight:650;cursor:pointer}
+.suggestion-item:hover,.suggestion-item:focus{background:#edf4ff!important;color:#174c9a!important;outline:none}
+.suggestion-status{padding:9px 11px;color:#738198;font-size:12px}
+.error{padding:12px 14px;margin-bottom:16px;border-radius:10px;background:#fef2f2;color:#b91c1c;font-size:13px;line-height:1.5}
+.submit{width:100%;height:49px;margin-top:8px;border:0;border-radius:12px;color:#fff;background:linear-gradient(135deg,#2866c5,#173e83);font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 8px 20px #2457a733}
+.submit:hover{filter:brightness(1.06)}
+.note{padding:12px 14px;margin-top:16px;border-radius:10px;background:#eff6ff;color:#315b91;font-size:12px;line-height:1.6}
+.links{text-align:center;color:#64748b;font-size:13px;margin:19px 0 0}.links a{color:#2457a7;font-weight:750;text-decoration:none}
+.back{display:block;text-align:center;margin-top:17px;font-size:12px;color:#64748b;text-decoration:none}
+@media(max-width:480px){.card{padding:26px 20px}.brand{margin-bottom:19px}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="brand">
+    <img src="{{ url_for('static', filename='images/bec-emblem.webp') }}" alt="BEC emblem">
+    <h1>VIDYAI</h1><p>Smart Academic Portal</p>
+  </div>
+  <h2>Student Registration</h2>
+  <p class="sub">Create your account to access your academic dashboard</p>
+  {% if error %}<div class="error" role="alert">{{ error }}</div>{% endif %}
+  <form method="POST" action="{{ url_for('student_register') }}" id="studentRegisterForm">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="field">
+      <label for="branch">1. Select Department</label>
+      <select id="branch" name="branch" required>
+        <option value="">Select Department</option>
+        {% for code,name in departments.items() %}
+          <option value="{{ code }}">{{ name }} ({{ code }})</option>
+        {% endfor %}
+      </select>
+      <small class="field-help">Select your department first. Name suggestions will be filtered to this department.</small>
+    </div>
+
+    <div class="field">
+      <label for="full_name">2. Full Name</label>
+      <input id="full_name" name="full_name" type="text" maxlength="150"
+             placeholder="Select department first" autocomplete="off" required disabled
+             aria-autocomplete="list" aria-controls="nameSuggestions" aria-expanded="false">
+      <small class="field-help" id="nameHelp">After selecting a department, type at least 3 letters of your official name.</small>
+      <div class="suggestions" id="nameSuggestions" role="listbox" aria-label="Matching student names"></div>
+    </div>
+
+    <div class="field">
+      <label for="regdno">Registration Number</label>
+      <input id="regdno" name="regdno" type="text" maxlength="30"
+             placeholder="Enter your college registration number" required>
+    </div>
+    <div class="field">
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" maxlength="254"
+             placeholder="Enter your email" autocomplete="email" required>
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" minlength="8"
+             autocomplete="new-password" placeholder="Create a password (at least 8 characters)" required>
+    </div>
+    <div class="field">
+      <label for="confirm_password">Confirm Password</label>
+      <input id="confirm_password" name="confirm_password" type="password" minlength="8"
+             autocomplete="new-password" placeholder="Confirm your password" required>
+    </div>
+    <button class="submit" type="submit">Create Account</button>
+  </form>
+  <div class="note">Choose your department, then select your official name from the suggestions. Your registration number and department are still verified against the college record. After submitting, your account remains pending until an administrator approves it.</div>
+  <p class="links">Already registered? <a href="{{ url_for('login', role='student') }}">Student Login</a></p>
+  <a class="back" href="{{ url_for('dashboard') }}">← Back to home</a>
+</main>
+
+<script>
+(() => {
+  const branch = document.getElementById("branch");
+  const nameInput = document.getElementById("full_name");
+  const suggestionBox = document.getElementById("nameSuggestions");
+  const nameHelp = document.getElementById("nameHelp");
+  const csrfToken = document.querySelector('meta[name="csrf-token"]').content;
+  let debounceTimer = null;
+  let activeController = null;
+
+  function closeSuggestions() {
+    suggestionBox.classList.remove("open");
+    suggestionBox.replaceChildren();
+    nameInput.setAttribute("aria-expanded", "false");
+  }
+
+  function showStatus(message) {
+    suggestionBox.replaceChildren();
+    const status = document.createElement("div");
+    status.className = "suggestion-status";
+    status.textContent = message;
+    suggestionBox.appendChild(status);
+    suggestionBox.classList.add("open");
+    nameInput.setAttribute("aria-expanded", "true");
+  }
+
+  function showSuggestions(names) {
+    suggestionBox.replaceChildren();
+    if (!names.length) {
+      showStatus("No matching names found in this department.");
+      return;
+    }
+    names.forEach(name => {
+      const option = document.createElement("button");
+      option.type = "button";
+      option.className = "suggestion-item";
+      option.setAttribute("role", "option");
+      option.textContent = name;
+      option.addEventListener("click", () => {
+        nameInput.value = name;
+        closeSuggestions();
+        nameHelp.textContent = "Name selected from the college student records.";
+        document.getElementById("regdno").focus();
+      });
+      suggestionBox.appendChild(option);
+    });
+    suggestionBox.classList.add("open");
+    nameInput.setAttribute("aria-expanded", "true");
+  }
+
+  branch.addEventListener("change", () => {
+    closeSuggestions();
+    nameInput.value = "";
+    nameInput.disabled = !branch.value;
+    nameInput.placeholder = branch.value ? "Start typing your official name" : "Select department first";
+    nameHelp.textContent = branch.value
+      ? "Type at least 3 letters to see matching names in the selected department."
+      : "Select your department before entering your name.";
+    if (activeController) activeController.abort();
+    if (branch.value) nameInput.focus();
+  });
+
+  nameInput.addEventListener("input", () => {
+    clearTimeout(debounceTimer);
+    closeSuggestions();
+    if (activeController) activeController.abort();
+
+    const query = nameInput.value.trim();
+    if (!branch.value || query.length < 3) {
+      nameHelp.textContent = branch.value
+        ? "Type at least 3 letters to see matching names."
+        : "Select your department first.";
+      return;
+    }
+
+    nameHelp.textContent = "Searching matching names...";
+    debounceTimer = setTimeout(async () => {
+      activeController = new AbortController();
+      try {
+        const response = await fetch("{{ url_for('student_name_suggestions') }}", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-CSRFToken": csrfToken
+          },
+          body: JSON.stringify({branch: branch.value, query}),
+          signal: activeController.signal
+        });
+        const data = await response.json();
+        if (!response.ok) {
+          showStatus(data.message || "Suggestions are temporarily unavailable.");
+          return;
+        }
+        showSuggestions(data.suggestions || []);
+        nameHelp.textContent = "Choose your official name from the suggestions.";
+      } catch (error) {
+        if (error.name !== "AbortError") {
+          nameHelp.textContent = "Unable to load suggestions. You can still enter your official name.";
+        }
+      }
+    }, 300);
+  });
+
+  document.addEventListener("click", event => {
+    if (!suggestionBox.contains(event.target) && event.target !== nameInput) {
+      closeSuggestions();
+    }
+  });
+
+  document.getElementById("studentRegisterForm").addEventListener("submit", event => {
+    if (!branch.value || nameInput.disabled || !nameInput.value.trim()) {
+      event.preventDefault();
+      nameHelp.textContent = "Select your department and enter your official name first.";
+      if (!branch.value) branch.focus();
+      else nameInput.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>

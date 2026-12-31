@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile | VIDYAI</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{
+      --navy:#102653;--blue:#2457a7;--blue2:#2866c5;--gold:#d7b45a;
+      --ink:#172b4d;--muted:#68788e;--line:#e2eaf4;--paper:#f3f6fb;
+      --green:#087b58;--red:#b42336;--white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}
+    .topbar{background:linear-gradient(105deg,#102653,#1d4b88);color:#fff;padding:16px clamp(18px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 7px 24px rgba(16,38,83,.15)}
+    .brand{display:flex;align-items:center;gap:11px}
+    .brand img{width:43px;height:43px;padding:4px;object-fit:contain;border-radius:50%;background:#fff}
+    .brand strong{display:block;font-size:17px}.brand small{display:block;margin-top:3px;color:#dce8fa;font-size:10px;letter-spacing:.1em}
+    .actions{display:flex;align-items:center;gap:9px}
+    .actions a,.actions button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:9px 13px;border:1px solid #ffffff55;border-radius:9px;background:#ffffff12;color:#fff;text-decoration:none;font-size:11px;font-weight:750;cursor:pointer}
+    .page{width:min(1200px,calc(100% - 36px));margin:27px auto 48px}
+    .hero{padding:27px 30px;border-radius:19px;color:#fff;background:linear-gradient(105deg,rgba(12,35,77,.97),rgba(36,87,167,.86)),url("{{ url_for('static', filename='images/bec-main-building.webp') }}") center/cover;box-shadow:0 14px 35px rgba(16,38,83,.14)}
+    .eyebrow{color:#f2d78f;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+    .hero h1{margin:9px 0 5px;font-size:clamp(25px,3vw,35px);letter-spacing:-.035em}
+    .hero p{margin:0;color:#e6effd;font-size:13px;line-height:1.7}
+    .profile-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+    .profile-item{min-width:0;padding:13px 14px;border:1px solid #ffffff30;border-radius:12px;background:#ffffff12}
+    .profile-item span{display:block;margin-bottom:5px;color:#cbdcf5;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .profile-item strong{display:block;color:#fff;font-size:13px;overflow-wrap:anywhere}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:27px 0 13px}
+    .section-head h2{margin:0;color:#14294d;font-size:19px}
+    .section-head p{margin:5px 0 0;color:var(--muted);font-size:11px}
+    .metric-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .metric{padding:18px 19px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 23px rgba(16,38,83,.045)}
+    .metric span{display:block;margin-bottom:8px;color:#6b7b91;font-size:11px;font-weight:750}
+    .metric strong{display:block;color:var(--blue);font-size:26px;letter-spacing:-.03em}
+    .metric small{display:block;margin-top:5px;color:#8290a3;font-size:10px;line-height:1.5}
+    .chart-card,.table-card{padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 23px rgba(16,38,83,.045)}
+    .chart-card h3,.table-card h3{margin:0 0 5px;color:#203858;font-size:14px}
+    .chart-card p,.table-card p{margin:0 0 14px;color:#7b899d;font-size:11px}
+    .canvas-wrap{position:relative;height:285px}
+    .table-scroll{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;min-width:520px}
+    th{padding:12px 14px;text-align:left;background:#183b73;color:#fff;font-size:11px;white-space:nowrap}
+    td{padding:13px 14px;border-bottom:1px solid #edf1f6;color:#34445c;font-size:12px}
+    tbody tr:nth-child(even){background:#f8faff}
+    .pill{display:inline-block;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:850}
+    .pill.available{background:#e7f8ef;color:#087b58}
+    .pill.missing{background:#fff4dd;color:#8a6414}
+    .empty{padding:25px;text-align:center;border:1px dashed #d4deeb;border-radius:12px;background:#fbfdff;color:#718096;font-size:12px}
+    .disclaimer{margin-top:13px;padding:12px 14px;border-radius:10px;background:#fff8e7;border:1px solid #f0dfb3;color:#785516;font-size:11px;line-height:1.6}
+    .footer{margin-top:22px;text-align:center;color:#8290a3;font-size:10px}
+    @media(max-width:850px){.profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-row{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.page{width:calc(100% - 22px);margin-top:14px}.topbar{padding:12px}.brand strong{font-size:14px}.brand small{font-size:9px}.actions a{display:none}.hero{padding:21px}.profile-grid{grid-template-columns:1fr 1fr;gap:8px}.profile-item{padding:10px}.metric-row{grid-template-columns:1fr 1fr;gap:8px}.metric{padding:14px}.metric strong{font-size:22px}.chart-card,.table-card{padding:14px}.canvas-wrap{height:235px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="{{ url_for('static', filename='images/bec-emblem.webp') }}" alt="College emblem">
+      <div><strong>VIDYAI</strong><small>STUDENT PROFILE</small></div>
+    </div>
+    <div class="actions">
+      <a href="{{ url_for('dashboard') }}">← Back to dashboard</a>
+      <form method="POST" action="{{ url_for('logout') }}" style="margin:0">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button type="submit">Sign out</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="eyebrow">Academic record</div>
+      <h1>{{ student.student_name }}</h1>
+      <p>Student profile and recorded semester performance.</p>
+      <div class="profile-grid">
+        <div class="profile-item"><span>Registration number</span><strong>{{ student.regdno }}</strong></div>
+        <div class="profile-item"><span>Department</span><strong>{{ department_names.get(student.branch, student.branch or 'Not available') }}</strong></div>
+        <div class="profile-item"><span>Department code</span><strong>{{ student.branch or '—' }}</strong></div>
+        <div class="profile-item"><span>Admission type</span><strong>{{ student.admission_type or 'Not available' }}</strong></div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div><h2>Academic Summary</h2><p>Based on the semester SGPA records currently stored for this student.</p></div>
+    </div>
+    <section class="metric-row">
+      <div class="metric">
+        <span>Recorded semesters</span>
+        <strong>{{ results|length }}</strong>
+        <small>Semesters with a result row</small>
+      </div>
+      <div class="metric">
+        <span>Average recorded SGPA</span>
+        <strong>{{ '%.3f'|format(average_sgpa) if average_sgpa is not none else '—' }}</strong>
+        <small>Simple average of available semester SGPAs</small>
+      </div>
+      <div class="metric">
+        <span>Latest semester SGPA</span>
+        <strong>
+          {% set latest = results|selectattr('sgpa','ne',none)|list %}
+          {{ '%.3f'|format(latest[-1].sgpa|float) if latest else '—' }}
+        </strong>
+        <small>{% if latest %}{{ latest[-1].semester_code }}{% else %}No SGPA recorded{% endif %}</small>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <div><h2>Semester Performance</h2><p>SGPA trend across the semesters available in the college database.</p></div>
+    </div>
+    {% if results %}
+      <section class="chart-card">
+        <h3>Semester-wise SGPA Graph</h3>
+        <p>SGPA is displayed on a 0–10 scale. Missing SGPA values are left blank.</p>
+        <div class="canvas-wrap"><canvas id="studentSgpaChart" aria-label="Student semester SGPA trend"></canvas></div>
+      </section>
+    {% else %}
+      <div class="empty">No semester results are currently available for this student.</div>
+    {% endif %}
+
+    <div class="section-head">
+      <div><h2>Semester-wise Results</h2><p>Recorded SGPA for each semester.</p></div>
+    </div>
+    {% if results %}
+      <section class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Semester</th><th>SGPA</th><th>Result record</th></tr></thead>
+            <tbody>
+              {% for row in results %}
+                <tr>
+                  <td><strong>{{ row.semester_code }}</strong></td>
+                  <td>{{ '%.3f'|format(row.sgpa|float) if row.sgpa is not none else '—' }}</td>
+                  <td>
+                    {% if row.sgpa is not none %}
+                      <span class="pill available">Available</span>
+                    {% else %}
+                      <span class="pill missing">SGPA not recorded</span>
+                    {% endif %}
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <div class="disclaimer">
+          The average shown above is a simple average of the available semester SGPAs. It is not an official CGPA unless it is calculated using the university's credit-weighting rules.
+        </div>
+      </section>
+    {% endif %}
+
+    <p class="footer">VIDYAI · Bapatla Engineering College · Student academic profile</p>
+  </main>
+
+  {% if results %}
+  <script>
+    const labels = [{% for row in results %}{{ row.semester_code|tojson }}{% if not loop.last %},{% endif %}{% endfor %}];
+    const values = [{% for row in results %}{{ (row.sgpa|float) if row.sgpa is not none else 'null' }}{% if not loop.last %},{% endif %}{% endfor %}];
+
+    const canvas = document.getElementById("studentSgpaChart");
+    if (canvas && window.Chart) {
+      new Chart(canvas, {
+        type: "line",
+        data: {
+          labels,
+          datasets: [{
+            label: "SGPA",
+            data: values,
+            borderColor: "#2457a7",
+            backgroundColor: "rgba(36,87,167,.13)",
+            fill: true,
+            tension: .3,
+            spanGaps: false,
+            pointRadius: 5,
+            pointHoverRadius: 7
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: true, labels: { color: "#52627a" } } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: "#65758b" } },
+            y: {
+              min: 0, max: 10,
+              title: { display: true, text: "SGPA" },
+              grid: { color: "#edf1f6" },
+              ticks: { color: "#65758b" }
+            }
+          }
+        }
+      });
+    }
+  </script>
+  {% endif %}
+</body>
+</html>

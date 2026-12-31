@@ -1,0 +1,999 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+
+<title>College Result Analysis Management System</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background: #172554;
+    color: white;
+    padding: 25px 15px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 19px;
+    line-height: 1.5;
+    padding: 0 10px;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #dbeafe;
+    padding: 14px 12px;
+    margin: 6px 0;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #1d4ed8;
+    color: white;
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+}
+
+header {
+    background: white;
+    padding: 24px 35px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 25px;
+    color: #172554;
+}
+
+header p {
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+.content {
+    padding: 30px;
+}
+
+h2 {
+    margin-top: 0;
+    color: #172554;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card,
+.panel {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.panel {
+    max-width: 950px;
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+}
+
+button {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #172554;
+}
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: #172554;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+table a {
+    color: #2455c3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+.highlight {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.empty {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media(max-width: 750px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 12px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+
+        .export-link { display:inline-block; margin:12px 0; padding:10px 16px; background:#244a8f; color:#fff; text-decoration:none; border-radius:7px; font-weight:600; }
+        .export-link:hover { background:#18366b; }
+    
+
+/* Floating AI Assistant - Large Professional Design */
+.ai-launcher {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 9999;
+    width: 62px;
+    height: 62px;
+    border: 0;
+    border-radius: 50%;
+    background: #1d4ed8;
+    color: #fff;
+    font-size: 27px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .28);
+    transition: background .2s ease, transform .2s ease;
+}
+
+.ai-launcher:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+.ai-chat-panel {
+    display: none;
+    position: fixed;
+    right: 24px;
+    bottom: 98px;
+    z-index: 9999;
+    width: 520px;
+    height: 680px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100vh - 120px);
+    background: #fff;
+    border: 1px solid #dbe3ef;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, .25);
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.ai-chat-panel.open {
+    display: flex;
+}
+
+.ai-chat-header {
+    background: #172554;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.ai-chat-header strong {
+    font-size: 19px;
+}
+
+.ai-chat-header small {
+    display: block;
+    margin-top: 6px;
+    color: #bfdbfe;
+    font-size: 13px;
+}
+
+.ai-close {
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.ai-chat-messages {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 22px;
+    background: #f8fafc;
+}
+
+.ai-message {
+    max-width: 90%;
+    padding: 14px 17px;
+    margin: 0 0 16px;
+    border-radius: 14px;
+    font-size: 15px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.ai-message.bot {
+    background: #e2e8f0;
+    color: #0f172a;
+    border-bottom-left-radius: 3px;
+}
+
+.ai-message.user {
+    background: #dbeafe;
+    color: #172554;
+    margin-left: auto;
+    border-bottom-right-radius: 3px;
+}
+
+.ai-chat-form {
+    display: flex;
+    gap: 10px;
+    padding: 17px;
+    border-top: 1px solid #e2e8f0;
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.ai-chat-form input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 14px;
+    outline: none;
+    font-size: 15px;
+}
+
+.ai-chat-form input:focus {
+    border-color: #1d4ed8;
+}
+
+.ai-chat-form button {
+    border: 0;
+    border-radius: 10px;
+    padding: 0 22px;
+    background: #1d4ed8;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.ai-chat-form button:hover {
+    background: #172554;
+}
+
+.ai-chat-form button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* Responsive chatbot for mobile screens */
+@media (max-width: 600px) {
+    .ai-launcher {
+        right: 16px;
+        bottom: 16px;
+    }
+
+    .ai-chat-panel {
+        right: 12px;
+        bottom: 88px;
+        width: calc(100vw - 24px);
+        height: calc(100dvh - 120px);
+        max-height: calc(100dvh - 110px);
+        border-radius: 15px;
+    }
+
+    .ai-chat-header {
+        padding: 16px;
+    }
+
+    .ai-chat-messages {
+        padding: 15px;
+    }
+
+    .ai-message {
+        max-width: 95%;
+        font-size: 14px;
+    }
+
+    .ai-chat-form {
+        padding: 12px;
+    }
+}
+
+
+/* VidyAI visual refresh */
+:root{--bec-navy:#10275c;--bec-blue:#1d4ed8;--bec-gold:#e8b84b;--bec-ink:#172554;--bec-muted:#64748b}
+body{background:#f4f7fc;color:#172554}
+.sidebar{background:linear-gradient(180deg,#10275c 0%,#172554 65%,#0b1b43 100%);box-shadow:8px 0 28px rgba(15,23,42,.10)}
+.bec-brand{display:flex;align-items:center;gap:12px;padding:8px 10px 24px;border-bottom:1px solid rgba(255,255,255,.16);margin-bottom:20px}
+.bec-brand img{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:50%;padding:4px;flex:0 0 auto}
+.bec-brand strong{display:block;font-size:14px;line-height:1.35;color:#fff}
+.bec-brand small{display:block;color:#cbdafa;font-size:11px;margin-top:4px;letter-spacing:.08em}
+.sidebar h2{font-size:15px;margin:0;padding:0;line-height:1.35}
+.sidebar a{border:1px solid transparent;transition:.2s ease}
+.sidebar a:hover,.sidebar a.active{background:rgba(67,125,255,.24);border-color:rgba(191,219,254,.22);transform:translateX(2px)}
+.main header{background:rgba(255,255,255,.96);border-bottom:1px solid #e6ecf5;padding:22px 34px}
+.main header h1{font-size:clamp(20px,2.4vw,28px);letter-spacing:-.03em}
+.content{max-width:1500px;margin:0 auto;padding:28px 34px}
+.bec-welcome{position:relative;isolation:isolate;overflow:hidden;min-height:245px;border-radius:22px;margin:0 0 28px;padding:36px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(9,27,69,.94),rgba(15,43,95,.76) 58%,rgba(15,43,95,.22)),url("/static/images/bec-main-building.webp") center 48%/cover no-repeat;box-shadow:0 16px 38px rgba(15,35,80,.18)}
+.bec-welcome:after{content:"";position:absolute;z-index:-1;width:260px;height:260px;right:-65px;top:-95px;border:1px solid rgba(255,255,255,.28);border-radius:50%;box-shadow:0 0 0 28px rgba(255,255,255,.06),0 0 0 58px rgba(255,255,255,.04)}
+.bec-welcome>div{max-width:680px;color:white}
+.bec-welcome .welcome-kicker{display:inline-flex;align-items:center;gap:9px;color:#f9d985;font-weight:800;letter-spacing:.14em;font-size:11px;text-transform:uppercase}
+.bec-welcome .welcome-kicker img{width:38px;height:38px;object-fit:contain;background:white;border-radius:50%;padding:3px}
+.bec-welcome h2{color:#fff;font-size:clamp(27px,4vw,42px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 12px;max-width:620px}
+.bec-welcome p{color:#e3ebff;line-height:1.7;margin:0;max-width:590px;font-size:15px}
+.cards{margin-top:18px;gap:18px}
+.card,.panel,.table-container{border:1px solid #e8edf5;border-radius:16px;box-shadow:0 8px 24px rgba(15,35,80,.055);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,35,80,.10)}
+.card h3{font-weight:600}
+.number{color:var(--bec-blue);font-size:36px;letter-spacing:-.04em}
+.panel{padding:26px}
+.table-container{padding:22px;margin-top:22px}
+th{background:#142e68;font-weight:700;white-space:nowrap}
+td{line-height:1.5}
+tbody tr:nth-child(even){background:#fbfcff}
+button,.export-link{border-radius:9px;transition:background .2s ease,transform .2s ease}
+button:hover,.export-link:hover{transform:translateY(-1px)}
+.college-logo{width:76px;height:76px;object-fit:contain;display:block}
+footer{margin-top:20px;border-top:1px solid #e6ecf5;background:#fff}
+@media(max-width:750px){.sidebar{width:100%;padding:18px}.bec-brand{padding-bottom:15px}.content{padding:18px}.main header{padding:18px}.bec-welcome{min-height:220px;padding:24px;background-position:center}.bec-welcome h2{font-size:29px}.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.cards{grid-template-columns:1fr}.bec-welcome{padding:20px}.bec-welcome p{font-size:14px}}
+
+</style>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/bec.css') }}"></head>
+
+<body>
+
+<div class="layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="bec-brand">
+            <img src="{{ url_for('static', filename='images/bec-emblem.webp') }}"
+                 alt="Bapatla Engineering College emblem"
+                 onerror="this.style.display='none'">
+            <div>
+                <strong>BAPATLA ENGINEERING COLLEGE</strong>
+                <small>VidyAI · RESULT ANALYSIS</small>
+            </div>
+        </div>
+
+        <a href="/?view=dashboard"
+           class="{{ 'active' if view == 'dashboard' else '' }}">
+            Dashboard
+        </a>
+
+        <a href="/?view=semester_toppers"
+           class="{{ 'active' if view == 'semester_toppers' else '' }}">
+            Semester-wise Toppers
+        </a>
+
+        <a href="/?view=branch_toppers"
+           class="{{ 'active' if view == 'branch_toppers' else '' }}">
+            {% if current_user.get('role') == 'faculty' %}
+                My Department Toppers
+            {% else %}
+                Branch-wise Toppers
+            {% endif %}
+        </a>
+
+        {% if current_user.get('role') == 'admin' %}
+        <a href="/?view=overall_ranking"
+           class="{{ 'active' if view == 'overall_ranking' else '' }}">
+            Overall College Ranking
+        </a>
+        {% endif %}
+
+        <a href="/?view=branch_ranking"
+           class="{{ 'active' if view == 'branch_ranking' else '' }}">
+            Branch-wise Ranking
+        </a>
+
+        {% if current_user.get('role') in ['admin', 'faculty'] %}
+        <a href="/?view=student_search"
+           class="{{ 'active' if view == 'student_search' else '' }}">
+            Student Search
+        </a>
+        {% endif %}
+        {% if current_user.get('role') == 'admin' %}
+        <a href="{{ url_for('manage_users') }}">Manage User Accounts</a>
+        {% endif %}
+        <form method="POST" action="{{ url_for('logout') }}" style="margin:24px 6px 0;">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button type="submit" style="width:100%;background:#dc2626;">Sign out · {{ current_user.get('username') }}</button>
+        </form>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <header>
+            <h1>College Result Analysis Management System</h1>
+            <p>Student Academic Performance Dashboard · {{ current_user.get('role', '')|title }} access</p>
+        </header>
+
+        <main class="content">
+        {% if view == 'dashboard' %}
+        <section class="bec-welcome">
+            <div>
+                <div class="welcome-kicker">
+                    <img src="{{ url_for('static', filename='images/bec-emblem.webp') }}"
+                         alt="BEC emblem" onerror="this.style.display='none'">
+                    BAPATLA ENGINEERING COLLEGE
+                </div>
+                <h2>Academic Performance at a Glance</h2>
+                <p>Welcome to VidyAI — one connected space for student results, department insights and academic excellence.</p>
+            </div>
+        </section>
+        {% endif %}
+
+        {% if view == 'dashboard' %}
+
+            <h2>Dashboard Overview</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <div class="number">{{ total_students }}</div>
+                </div>
+
+                <div class="card">
+                    <h3>Total Departments</h3>
+                    <div class="number">{{ total_branches }}</div>
+                </div>
+
+                <div class="card">
+                    <h3>Total Semesters</h3>
+                    <div class="number">{{ total_semesters }}</div>
+                </div>
+
+            </div>
+
+
+        {% elif view == 'semester_toppers' %}
+
+            <h2>Semester-wise Topper Analysis</h2>
+
+            <div class="panel">
+
+                <form method="GET" action="/">
+
+                    <input type="hidden" name="view"
+                           value="semester_toppers">
+
+                    <div class="form-group">
+                        <label>Select Semester</label>
+
+                        <select name="semester" required>
+                            <option value="">Choose Semester</option>
+
+                            {% for sem in semesters %}
+                            <option value="{{ sem.semester_id }}"
+                                {% if semester|string == sem.semester_id|string %}selected{% endif %}>
+                                {{ sem.semester_code }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <button type="submit">View Results</button>
+
+                </form>
+
+            </div>
+
+            {% if semester %}
+
+            <div class="table-container">
+                <h3>College Topper - Semester {{ semester_toppers[0].semester_code if semester_toppers else semester }}</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Semester</th>
+                            <th>Student Name</th>
+                            <th>Register Number</th>
+                            <th>Department</th>
+                            <th>Highest SGPA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    {% for topper in semester_toppers %}
+                        <tr>
+                            <td>{{ topper.semester_code }}</td>
+                            <td>{{ topper.student_name }}</td>
+                            <td>
+                                <a href="{{ url_for('student_details', regdno=topper.regdno) }}">
+                                    {{ topper.regdno }}
+                                </a>
+                            </td>
+                            <td>{{ department_names.get(topper.branch, topper.branch) }}</td>
+                            <td class="highlight">{{ topper.sgpa }}</td>
+                        </tr>
+                    {% else %}
+                        <tr>
+                            <td colspan="5" class="empty">
+                                No topper records found.
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+                <p><a class="export-link" href="{{ url_for('export_report', report_type='semester_toppers', semester=semester) }}">Download Excel Report</a></p>
+            {% endif %}
+
+
+        {% elif view == 'branch_toppers' %}
+
+            {% if current_user.get('role') == 'faculty' %}
+                <h2>My Department Topper Analysis</h2>
+                <p>Top-performing students in your assigned department.</p>
+            {% else %}
+                <h2>Branch-wise Topper Analysis</h2>
+            {% endif %}
+
+            <div class="panel">
+
+                <form method="GET" action="/">
+
+                    <input type="hidden" name="view"
+                           value="branch_toppers">
+
+                    <div class="form-group">
+                        <label>Select Semester</label>
+
+                        <select name="semester" required>
+                            <option value="">Choose Semester</option>
+
+                            {% for sem in semesters %}
+                            <option value="{{ sem.semester_id }}"
+                                {% if semester|string == sem.semester_id|string %}selected{% endif %}>
+                                {{ sem.semester_code }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <button type="submit">View Results</button>
+
+                </form>
+
+            </div>
+
+            {% if semester %}
+
+            <div class="table-container">
+
+                <h3>
+                    {% if current_user.get('role') == 'faculty' %}
+                        My Department Topper - Semester {{ branch_toppers[0].semester_code if branch_toppers else semester }}
+                    {% else %}
+                        Department Toppers - Semester {{ branch_toppers[0].semester_code if branch_toppers else semester }}
+                    {% endif %}
+                </h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Semester</th>
+                            <th>Department</th>
+                            <th>Student Name</th>
+                            <th>Register Number</th>
+                            <th>Highest SGPA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    {% for topper in branch_toppers %}
+                        <tr>
+                            <td>{{ topper.semester_code }}</td>
+                            <td>{{ department_names.get(topper.branch, topper.branch) }}</td>
+                            <td>{{ topper.student_name }}</td>
+                            <td>
+                                <a href="{{ url_for('student_details', regdno=topper.regdno) }}">
+                                    {{ topper.regdno }}
+                                </a>
+                            </td>
+                            <td class="highlight">{{ topper.sgpa }}</td>
+                        </tr>
+                    {% else %}
+                        <tr>
+                            <td colspan="5" class="empty">
+                                No branch topper records found.
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+
+            </div>
+
+                <p><a class="export-link" href="{{ url_for('export_report', report_type='branch_toppers', semester=semester) }}">Download Excel Report</a></p>
+            {% endif %}
+
+
+        {% elif view == 'overall_ranking' %}
+
+            <h2>Overall College Ranking</h2>
+
+            <p>R23 students are evaluated across six semesters; L24 lateral-entry students are evaluated from 2-1 to 3-2. Both groups appear in one combined ranking.</p>
+            <p><strong>Note:</strong> This is provisional average SGPA, not official credit-weighted CGPA.</p>
+
+            <p><a class="export-link" href="{{ url_for('export_report', report_type='overall_ranking') }}">Download Overall Ranking Excel</a></p>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Student Name</th>
+                            <th>Register Number</th>
+                            <th>Department</th>
+                            <th>Admission Type</th>
+                            <th>Average SGPA</th>
+                            <th>Semesters</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    {% for student in overall_toppers %}
+                        <tr>
+                            <td class="highlight">{{ student.student_rank }}</td>
+                            <td>{{ student.student_name }}</td>
+                            <td>
+                                <a href="{{ url_for('student_details', regdno=student.regdno) }}">
+                                    {{ student.regdno }}
+                                </a>
+                            </td>
+                            <td>{{ department_names.get(student.branch, student.branch or 'Unknown') }}</td>
+                            <td>{{ student.admission_type }}</td>
+                            <td class="highlight">{{ student.average_sgpa }}</td>
+                            <td>{{ student.completed_semesters }}/{{ 4 if student.admission_type.startswith('L24') else 6 }}</td>
+                        </tr>
+                    {% else %}
+                        <tr>
+                            <td colspan="7" class="empty">
+                                No eligible students found.
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+
+            </div>
+
+
+        {% elif view == 'branch_ranking' %}
+
+            <h2>Branch-wise Student Ranking</h2>
+
+            <div class="panel">
+
+                <form method="GET" action="/">
+
+                    <input type="hidden" name="view"
+                           value="branch_ranking">
+
+                    <div class="form-group">
+                        <label>Select Department</label>
+
+                        <select name="branch" required>
+                            <option value="">Choose Department</option>
+
+                            {% for dept in departments %}
+                            <option value="{{ dept.branch }}"
+                                {% if branch == dept.branch %}selected{% endif %}>
+                                {{ dept.branch }} -
+                                {{ department_names.get(dept.branch, dept.branch) }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <button type="submit">View Results</button>
+
+                </form>
+
+            </div>
+
+            {% if branch %}
+
+            <p><a class="export-link" href="{{ url_for('export_report', report_type='branch_ranking', branch=branch) }}">Download Branch Ranking Excel</a></p>
+
+            <div class="table-container">
+
+                <h3>
+                    Ranking:
+                    {{ department_names.get(branch, branch) }}
+                </h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Student Name</th>
+                            <th>Register Number</th>
+                            <th>Department</th>
+                            <th>Admission Type</th>
+                            <th>Average SGPA</th>
+                            <th>Semesters</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    {% for student in branch_rankings %}
+                        <tr>
+                            <td class="highlight">{{ student.student_rank }}</td>
+                            <td>{{ student.student_name }}</td>
+                            <td>
+                                <a href="{{ url_for('student_details', regdno=student.regdno) }}">
+                                    {{ student.regdno }}
+                                </a>
+                            </td>
+                            <td>{{ department_names.get(student.branch, student.branch) }}</td>
+                            <td>{{ student.admission_type }}</td>
+                            <td class="highlight">{{ student.average_sgpa }}</td>
+                            <td>{{ student.completed_semesters }}/{{ 4 if student.admission_type.startswith('L24') else 6 }}</td>
+                        </tr>
+                    {% else %}
+                        <tr>
+                            <td colspan="7" class="empty">
+                                No ranking records found.
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+
+            </div>
+
+            {% endif %}
+
+
+        {% elif view == 'student_search' %}
+
+            <h2>Student Search</h2>
+
+            <div class="panel">
+
+                <form action="/search" method="GET">
+
+                    <div class="form-group">
+                        <label>Enter Registration Number</label>
+
+                        <input
+                            type="text"
+                            name="regdno"
+                            placeholder="Example: Y23AIT403"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit">Search Student</button>
+
+                </form>
+
+            </div>
+
+        {% endif %}
+
+        </main>
+
+        <footer>
+            College Result Analysis Management System
+        </footer>
+
+    </div>
+
+</div>
+
+
+
+<!-- Floating AI Assistant -->
+<div class="ai-chat-panel" id="aiChatPanel" aria-label="College AI Assistant" aria-hidden="true">
+    <div class="ai-chat-header">
+        <div><strong>College AI Assistant</strong><small>College results + general AI</small></div>
+        <button class="ai-close" id="aiCloseButton" type="button" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
+        <div class="ai-message bot">Hello! I'm your Hybrid College AI Assistant. Ask me about actual college results, toppers and rankings, or ask me general questions.</div>
+    </div>
+    <form class="ai-chat-form" id="aiChatForm">
+        <input id="aiChatInput" type="text" placeholder="Type your question..." autocomplete="off" aria-label="Your question">
+        <button type="submit">Send</button>
+    </form>
+</div>
+<button class="ai-launcher" id="aiLauncher" type="button" aria-label="Open AI assistant" aria-expanded="false" title="Ask AI Assistant">&#129302;</button>
+<script>
+(function () {
+    const launcher = document.getElementById('aiLauncher');
+    const panel = document.getElementById('aiChatPanel');
+    const closeButton = document.getElementById('aiCloseButton');
+    const form = document.getElementById('aiChatForm');
+    const input = document.getElementById('aiChatInput');
+    const messages = document.getElementById('aiChatMessages');
+
+    function setChatOpen(open) {
+        panel.classList.toggle('open', open);
+        panel.setAttribute('aria-hidden', String(!open));
+        launcher.setAttribute('aria-expanded', String(open));
+        if (open) input.focus();
+    }
+    const conversationHistory = [];
+
+    function addMessage(text, type) {
+        const item = document.createElement('div');
+        item.className = 'ai-message ' + type;
+        item.textContent = text;
+        messages.appendChild(item);
+        messages.scrollTop = messages.scrollHeight;
+    }
+    launcher.addEventListener('click', () => setChatOpen(!panel.classList.contains('open')));
+    closeButton.addEventListener('click', () => setChatOpen(false));
+    form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        const question = input.value.trim();
+        if (!question) return;
+        addMessage(question, 'user');
+        input.value = '';
+        const sendButton = form.querySelector('button[type="submit"]');
+        sendButton.disabled = true;
+        sendButton.textContent = '...';
+        try {
+            const historyForRequest = conversationHistory.slice(-10);
+            const response = await fetch('/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'X-CSRFToken': document.querySelector('meta[name=csrf-token]').content },
+                body: JSON.stringify({
+                    message: question,
+                    history: historyForRequest
+                })
+            });
+            const data = await response.json();
+            if (!response.ok) throw new Error(data.error || 'The assistant could not respond.');
+            const answer = data.reply || 'I could not generate a response. Please try again.';
+            conversationHistory.push(
+                { role: 'user', content: question },
+                { role: 'assistant', content: answer }
+            );
+            if (conversationHistory.length > 12) conversationHistory.splice(0, conversationHistory.length - 12);
+            addMessage(answer, 'bot');
+        } catch (error) {
+            addMessage(error.message || 'Could not connect to the assistant. Please try again.', 'bot');
+        } finally {
+            sendButton.disabled = false;
+            sendButton.textContent = 'Send';
+            input.focus();
+        }
+    });
+})();
+</script>
+</body>
+</html>

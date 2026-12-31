@@ -1,0 +1,13 @@
+{
+    "model": "LinearRegression",
+    "total_examples": 3579,
+    "unique_students": 1019,
+    "training_examples": 2873,
+    "testing_examples": 706,
+    "training_students": 815,
+    "testing_students": 204,
+    "mae": 0.6227209515497535,
+    "rmse": 0.8473618782407153,
+    "r2": 0.7521275121866738,
+    "note": "Student-level holdout evaluation. Predictions are estimates, not official results or guaranteed outcomes."
+}

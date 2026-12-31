@@ -1,0 +1,460 @@
+
+:root{--navy:#102653;--blue:#2457a7;--gold:#d7b45a;--paper:#f4f7fc;--line:#e4eaf3}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif!important;background:var(--paper)!important;color:#172b4d!important}
+input,select,textarea{border-radius:11px!important;border:1px solid #d5deeb!important;padding:12px 14px!important}
+input:focus,select:focus,textarea:focus{outline:none!important;border-color:#3973c9!important;box-shadow:0 0 0 4px #3973c91c!important}
+button,.btn{border-radius:11px!important;background:linear-gradient(135deg,#2457a7,#173b78)!important;box-shadow:0 5px 14px #183b7326;transition:.18s}
+button:hover,.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.sidebar{background:linear-gradient(180deg,#102653,#173c76)!important;padding:24px 16px!important;box-shadow:8px 0 28px #0b1f3d12}
+.sidebar h2{position:relative;padding:74px 10px 18px!important;margin:0 0 22px!important;border-bottom:1px solid #ffffff24;font-size:17px!important}
+.sidebar h2:before{content:"";position:absolute;top:0;left:10px;width:58px;height:58px;background:url('/static/images/bec-emblem.webp') center/contain no-repeat;border-radius:50%;background-color:#fff}
+.sidebar a{border-radius:11px!important;padding:13px 14px!important;margin:5px 0!important}
+.sidebar a:hover,.sidebar a.active{background:#ffffff1c!important;box-shadow:inset 3px 0 var(--gold)}
+.main>header{background:linear-gradient(110deg,#fff,#edf3fb)!important;border-bottom:1px solid var(--line);padding:27px 36px!important;position:relative}
+.main>header h1{font-size:clamp(21px,2vw,29px)!important;font-weight:800}
+.content{padding:30px 34px!important}
+.card,.panel,.table-container{border:1px solid var(--line);border-radius:17px!important;box-shadow:0 8px 26px #1026530b!important}
+.card{position:relative;overflow:hidden}.card:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.number{color:var(--blue)!important;font-weight:800}
+th{background:#183b73!important;color:#fff}td,th{padding:14px 16px!important}tbody tr:nth-child(even){background:#f8faff}tbody tr:hover{background:#edf4ff!important}
+body:has(.login-shell){background:linear-gradient(135deg,#0b1d3d,#1c4a8b 62%,#dbe7f6)!important}
+.login-shell{border:1px solid #ffffff80;box-shadow:0 30px 90px #071a3c55!important}
+.brand-panel{position:relative;isolation:isolate;background:linear-gradient(90deg,#0c2146ed,#143d78c9),url('/static/images/bec-main-building.webp') center/cover!important}
+.brand-panel:after{content:"";position:absolute;z-index:-1;right:-35px;bottom:-35px;width:260px;height:260px;background:url('/static/images/bec-emblem.webp') center/contain no-repeat;opacity:.13}
+.brand-mark{background:#fff!important;padding:7px;border:2px solid #ffffff8c;overflow:hidden}.brand-mark img{width:100%;height:100%;object-fit:contain}
+.top{background:linear-gradient(100deg,#102653,#1b477f)!important;padding:17px 4%!important;box-shadow:0 5px 20px #10265320}
+.top strong{display:flex;align-items:center;gap:12px;font-size:16px}
+.top strong:before{content:"";display:inline-block;width:40px;height:40px;background:#fff url('/static/images/bec-emblem.webp') center/contain no-repeat;border-radius:50%}
+.wrap{max-width:1380px!important;margin:34px auto!important}.wrap>h1{font-size:clamp(26px,3vw,36px);letter-spacing:-.7px}
+.grid{align-items:start}.card h2{font-size:20px;color:var(--navy)}.field label{color:#263b5c}
+.notice{border:1px solid #b7e5d1}.error{border:1px solid #fecaca}.filters{gap:11px!important}.account-count{font-weight:600}
+.status-active,.status-disabled{display:inline-block;padding:5px 10px;border-radius:30px;background:#e8f8ef}.status-disabled{background:#fff0f0}
+.student-hint{border:1px solid #d5e5fb;border-radius:12px}
+.hero{border:1px solid var(--line);border-radius:20px!important;background:linear-gradient(115deg,#fff,#e6eef9)!important;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:0;top:0;width:34%;height:100%;background:url('/static/images/bec-campus-building.webp') center/cover;opacity:.18;pointer-events:none}
+.stat{border:1px solid #dce7f5;background:#f5f8fe!important;border-radius:14px!important}.stat strong{color:var(--blue)!important}
+.bec-welcome{min-height:205px;margin:0 0 25px;padding:30px 34px;border-radius:19px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#102653ed 0%,#183b73d9 52%,#183b7360 100%),url('/static/images/bec-main-building.webp') center 42%/cover;box-shadow:0 14px 32px #10265324;overflow:hidden}
+.bec-welcome>div{max-width:620px}.bec-welcome span{font-size:11px;font-weight:800;letter-spacing:2px;color:#f2d78f}.bec-welcome h2{font-size:clamp(22px,3vw,32px);color:white;margin:10px 0}.bec-welcome p{color:#e4edfa;line-height:1.6;margin:0}
+@media(max-width:750px){.content{padding:18px!important}.main>header{padding:20px!important}.sidebar{padding:16px!important}.wrap{margin:20px auto!important}.filters{grid-template-columns:1fr!important}.brand-panel{min-height:230px}}
+
+
+
+/* ==========================================================
+   BEC BRO — INTERFACE POLISH LAYER
+   Safe visual-only additions: no Flask routes or data logic.
+   ========================================================== */
+
+:root {
+    --bec-ink: #172b4d;
+    --bec-muted: #64748b;
+    --bec-surface: #ffffff;
+    --bec-soft-blue: #edf4ff;
+    --bec-shadow: 0 12px 32px rgba(16, 38, 83, .08);
+}
+
+html { scroll-behavior: smooth; }
+body {
+    color: var(--bec-ink) !important;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+::selection { background: #c9dcff; color: #102653; }
+
+/* Sidebar branding and navigation */
+.layout { min-height: 100vh; }
+.sidebar {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    min-height: 100vh;
+    width: 260px;
+    flex: 0 0 260px;
+}
+.bec-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px 24px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,.16);
+}
+.bec-brand img {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    object-fit: contain;
+    padding: 4px;
+    border-radius: 50%;
+    background: #fff;
+}
+.bec-brand strong {
+    display: block;
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: .02em;
+}
+.bec-brand small {
+    display: block;
+    margin-top: 5px;
+    color: #d5e3fb;
+    font-size: 10px;
+    letter-spacing: .11em;
+}
+.sidebar a {
+    display: flex;
+    align-items: center;
+    min-height: 43px;
+    color: #edf4ff !important;
+    border: 1px solid transparent;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.sidebar a:hover,
+.sidebar a.active {
+    color: #fff !important;
+    background: rgba(255,255,255,.13) !important;
+    border-color: rgba(255,255,255,.12);
+    box-shadow: inset 3px 0 var(--gold);
+    transform: translateX(2px);
+}
+.sidebar form button {
+    width: 100%;
+    min-height: 42px;
+    color: #fff;
+    background: linear-gradient(135deg, #2457a7, #173b78) !important;
+}
+
+/* Main header and page rhythm */
+.main { min-width: 0; }
+.main > header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 5px 20px rgba(16,38,83,.045);
+}
+.main > header h1 {
+    color: #142b52 !important;
+    letter-spacing: -.035em;
+    line-height: 1.2;
+}
+.main > header p {
+    color: #63748d !important;
+    font-size: 13px;
+}
+.content {
+    width: 100%;
+    max-width: 1540px;
+    margin: 0 auto;
+}
+.content > h2 {
+    margin: 2px 0 18px;
+    color: #142b52;
+    font-size: clamp(21px, 2vw, 27px);
+    font-weight: 800;
+    letter-spacing: -.025em;
+}
+.content > p { color: #53647d; line-height: 1.65; }
+
+/* Welcome hero */
+.bec-welcome {
+    min-height: 225px;
+    padding: 34px 38px;
+    margin-bottom: 28px;
+    border: 1px solid rgba(255,255,255,.35);
+    background-position: center 44%;
+}
+.bec-welcome .welcome-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #f7df9e;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.bec-welcome .welcome-kicker img {
+    width: 38px;
+    height: 38px;
+    padding: 3px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
+}
+.bec-welcome h2 {
+    max-width: 650px;
+    margin: 17px 0 12px;
+    color: #fff !important;
+    font-size: clamp(27px, 3.2vw, 40px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -.04em;
+}
+.bec-welcome p {
+    max-width: 620px;
+    color: #e8f0ff !important;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* Dashboard metric cards and shared surfaces */
+.cards {
+    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.card, .panel, .table-container {
+    background: var(--bec-surface);
+    border: 1px solid #e3eaf4 !important;
+    border-radius: 17px !important;
+    box-shadow: var(--bec-shadow) !important;
+}
+.card {
+    min-height: 118px;
+    padding: 24px !important;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(16,38,83,.12) !important;
+}
+.card h3 {
+    margin: 2px 0 12px;
+    color: #64748b !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .015em;
+}
+.number {
+    color: #2457a7 !important;
+    font-size: clamp(30px, 3vw, 38px);
+    font-weight: 850;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+.panel {
+    max-width: 980px;
+    padding: 26px !important;
+}
+.panel h3, .table-container h3 {
+    color: #173663;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+/* Forms and buttons */
+.form-group { margin-bottom: 20px; }
+.form-group label, label {
+    color: #263b5c;
+    font-size: 13px;
+    font-weight: 750;
+}
+select, input, textarea {
+    min-height: 44px;
+    color: #172b4d !important;
+    background-color: #fff !important;
+    border-color: #d7e1ef !important;
+    font: inherit;
+}
+select:hover, input:hover, textarea:hover {
+    border-color: #aebfd8 !important;
+}
+input::placeholder { color: #8391a6 !important; opacity: 1; }
+button, .btn, .export-link {
+    min-height: 42px;
+    border-radius: 11px !important;
+    font-weight: 700;
+}
+button:active, .btn:active { transform: translateY(0); }
+.export-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    color: #fff !important;
+    background: linear-gradient(135deg, #2457a7, #173b78);
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(36,87,167,.18);
+}
+.export-link:hover { color: #fff !important; }
+
+/* Result tables */
+.table-container {
+    padding: 22px !important;
+    margin-top: 22px;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+}
+thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    color: #fff !important;
+    background: #183b73 !important;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: .025em;
+    white-space: nowrap;
+}
+thead th:first-child { border-top-left-radius: 8px; }
+thead th:last-child { border-top-right-radius: 8px; }
+td {
+    color: #26364d !important;
+    font-size: 13px;
+    border-bottom: 1px solid #e9eef5;
+}
+tbody tr:nth-child(even) { background: #f8faff !important; }
+tbody tr:hover { background: #edf4ff !important; }
+td a, table a {
+    color: #1e57aa !important;
+    font-weight: 750;
+    text-decoration: none;
+}
+td a:hover, table a:hover { text-decoration: underline; }
+.highlight {
+    color: #174fc4 !important;
+    font-weight: 850;
+}
+.empty {
+    color: #718096 !important;
+    padding: 26px !important;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    margin-top: 24px;
+    padding: 18px 24px;
+    color: #74839a !important;
+    background: #fff;
+    border-top: 1px solid #e6ecf5;
+    font-size: 12px;
+}
+
+/* Chat widget: retain existing IDs and /api/chat behavior */
+.ai-launcher {
+    position: fixed;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    right: 25px;
+    bottom: 25px;
+    border: 0;
+    border-radius: 21px !important;
+    color: #fff !important;
+    background: linear-gradient(135deg, #2b6bd1, #173e83) !important;
+    box-shadow: 0 12px 30px rgba(30,83,166,.32), 0 0 0 7px rgba(37,99,235,.08) !important;
+    font-size: 27px;
+    z-index: 9999;
+}
+.ai-chat-panel {
+    border: 1px solid #dbe5f2 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 24px 70px rgba(15,35,75,.24) !important;
+}
+.ai-chat-header {
+    color: #fff !important;
+    background: linear-gradient(120deg, #102653, #2457a7) !important;
+}
+.ai-chat-header strong { color: #fff !important; }
+.ai-chat-header small, .ai-chat-header .ai-status { color: #d7e7ff !important; }
+.ai-header-actions button, .ai-close, .ai-icon-btn {
+    min-height: 34px;
+    color: #fff !important;
+    background: rgba(255,255,255,.14) !important;
+    box-shadow: none !important;
+}
+.ai-quick-prompts button {
+    min-height: 32px;
+    color: #1d4e96 !important;
+    background: #fff !important;
+    border: 1px solid #d7e3f7;
+    box-shadow: none !important;
+}
+.ai-message.bot { color: #24324b !important; background: #fff !important; }
+.ai-message.user { color: #fff !important; }
+.ai-chat-form input { color: #172b4d !important; }
+.ai-chat-form button {
+    color: #fff !important;
+    background: linear-gradient(135deg, #2457a7, #173b78) !important;
+}
+
+/* Keyboard accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+    outline: 3px solid rgba(57,115,201,.42);
+    outline-offset: 2px;
+}
+
+/* Tablet and mobile layouts */
+@media (max-width: 900px) {
+    .sidebar { width: 230px; flex-basis: 230px; }
+    .content { padding: 24px 22px !important; }
+    .main > header { padding: 22px 24px !important; }
+    .bec-welcome { padding: 28px; }
+}
+@media (max-width: 750px) {
+    .layout { display: flex; flex-direction: column; }
+    .sidebar {
+        position: relative;
+        top: auto;
+        width: 100%;
+        min-height: auto;
+        flex: 0 0 auto;
+        padding: 14px !important;
+    }
+    .bec-brand { padding: 5px 8px 14px; margin-bottom: 12px; }
+    .sidebar a { display: inline-flex; margin: 4px 3px !important; padding: 10px 12px !important; }
+    .sidebar form { max-width: 240px; margin: 12px 4px 0 !important; }
+    .main > header { position: relative; top: auto; padding: 18px 20px !important; }
+    .content { padding: 18px !important; }
+    .bec-welcome { min-height: 200px; padding: 23px; background-position: center; }
+    .bec-welcome h2 { font-size: 28px; }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .card { padding: 18px !important; }
+    .panel { padding: 20px !important; }
+}
+@media (max-width: 480px) {
+    .cards { grid-template-columns: 1fr; }
+    .bec-welcome { padding: 19px; }
+    .bec-welcome .welcome-kicker { font-size: 9px; }
+    .bec-welcome h2 { font-size: 25px; }
+    .main > header h1 { font-size: 20px !important; }
+    .table-container { padding: 12px !important; }
+    .ai-launcher { width: 58px; height: 58px; right: 16px; bottom: 16px; }
+    .ai-chat-panel { right: 10px !important; bottom: 84px !important; width: calc(100vw - 20px) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+/* Fix login portal names visibility */
+.login-shell button,
+.login-shell button * {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Improve portal button appearance */
+.login-shell button {
+    font-weight: 800 !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Selected portal */
+.login-shell button.active,
+.login-shell button[aria-pressed="true"] {
+    background: linear-gradient(135deg, #3478df, #173b78) !important;
+    border: 2px solid #f2d78f !important;
+}

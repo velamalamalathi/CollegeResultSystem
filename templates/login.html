@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>Sign in | VIDYAI</title>
+  <style>
+    :root{
+      --navy:#102653;--blue:#2457a7;--blue2:#2866c5;--ink:#172b4d;
+      --muted:#718096;--line:#dce5f1;--pale:#f5f8fd;--gold:#d7b45a;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100vh;padding:28px;display:grid;place-items:center;
+      font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);
+      background:linear-gradient(125deg,#0d2144 0%,#1d4b88 55%,#8eadd5 100%);
+    }
+    .login-shell{
+      width:min(100%,1120px);min-height:680px;display:grid;
+      grid-template-columns:.92fr 1.08fr;background:#fff;border-radius:26px;
+      overflow:hidden;border:1px solid rgba(255,255,255,.7);
+      box-shadow:0 28px 90px rgba(5,20,48,.36);
+    }
+    .brand-panel{
+      position:relative;isolation:isolate;overflow:hidden;
+      padding:48px 44px 34px;color:#fff;display:flex;flex-direction:column;
+      justify-content:space-between;
+      background:linear-gradient(125deg,rgba(7,29,65,.96),rgba(27,63,125,.88)),
+        url("{{ url_for('static', filename='images/bec-main-building.webp') }}") center/cover no-repeat;
+    }
+    .brand-panel:after{
+      content:"";position:absolute;z-index:-1;right:-110px;bottom:-125px;width:360px;height:360px;
+      border:1px solid rgba(255,255,255,.18);border-radius:50%;
+      box-shadow:0 0 0 28px rgba(255,255,255,.045),0 0 0 62px rgba(255,255,255,.035);
+    }
+    .brand-name{font-size:18px;font-weight:850;letter-spacing:-.025em;color:#fff}
+    .brand-name span{color:#e5c46d}
+    .brand-heading{max-width:440px;margin:55px 0 16px;font-size:clamp(32px,3.8vw,46px);
+      line-height:1.13;letter-spacing:-.045em;color:#fff}
+    .brand-heading span{color:#c9dcff}
+    .brand-copy{max-width:445px;color:#e0eaf9;font-size:14px;line-height:1.8;margin:0}
+    .feature-panel{
+      max-width:470px;margin-top:34px;padding:20px 21px;border:1px solid rgba(255,255,255,.23);
+      border-radius:17px;background:rgba(255,255,255,.09);backdrop-filter:blur(8px);
+    }
+    .feature-panel h3{margin:0 0 12px;color:#fff;font-size:14px}
+    .feature-row{display:flex;align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 0;border-top:1px solid rgba(255,255,255,.13);font-size:12px;color:#e7effb}
+    .feature-row strong{color:#9fe8e2;font-weight:750;white-space:nowrap}
+    .brand-footer{padding-top:17px;border-top:1px solid rgba(255,255,255,.28);
+      color:#d8e6fa;font-size:11px;line-height:1.7}
+    .form-panel{padding:48px clamp(28px,5vw,60px);display:flex;flex-direction:column;justify-content:center}
+    .eyebrow{color:#2865bd;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+    .form-panel h2{margin:9px 0 7px;color:#14294d;font-size:31px;letter-spacing:-.04em}
+    .intro{margin:0 0 24px;color:#718096;font-size:14px;line-height:1.7}
+    .alert{padding:12px 14px;margin:0 0 13px;border-radius:11px;font-size:13px;line-height:1.5}
+    .alert-error{color:#a51d2d;background:#fff0f1;border:1px solid #ffd4d8}
+    .alert-success{color:#08724e;background:#ecfdf5;border:1px solid #b8ead6}
+    .field-label{display:block;margin:0 0 9px;color:#243955;font-size:13px;font-weight:800}
+    .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:21px}
+    .role{
+      min-height:76px;padding:11px 7px;border:1px solid #d8e2ef;border-radius:12px;
+      color:#29405f;background:#f8faff;font-size:13px;font-weight:800;cursor:pointer;
+      transition:background .18s,border-color .18s,transform .18s;
+    }
+    .role:hover{transform:translateY(-1px);border-color:#9bb8e2}
+    .role .emoji{display:block;font-size:21px;margin-bottom:5px}
+    .role.active{color:#174c9a;background:#eaf2ff;border:2px solid #2c68c5;
+      box-shadow:0 0 0 3px rgba(40,101,189,.09)}
+    .field{margin:14px 0}
+    .input-wrap{position:relative}
+    .field input{
+      width:100%;height:49px;padding:0 14px;border:1px solid #d5deeb;border-radius:11px;
+      outline:none;background:#f8faff;color:#172b4d;font:inherit;font-size:14px;
+      transition:border-color .18s,box-shadow .18s,background .18s;
+    }
+    .field input:focus{border-color:#3973c9;box-shadow:0 0 0 4px rgba(57,115,201,.12);background:#fff}
+    .field input::placeholder{color:#94a0b1}
+    .password-input{padding-right:68px!important}
+    .show-password{
+      position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;
+      padding:7px 9px;border-radius:8px;background:transparent;color:#2457a7;
+      font-size:12px;font-weight:800;cursor:pointer;
+    }
+    .show-password:hover{background:#eaf2ff}
+    .options{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 19px}
+    .remember{display:flex;align-items:center;gap:8px;color:#52627a;font-size:12px;cursor:pointer}
+    .remember input{width:15px;height:15px;margin:0;accent-color:#2457a7}
+    .forgot{color:#52627a;font-size:12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .forgot:hover{color:#2457a7}
+    .forgot-help{display:none;margin:-7px 0 14px;padding:10px 12px;border-radius:10px;
+      background:#f3f7fd;border:1px solid #dfe8f4;color:#596b83;font-size:12px;line-height:1.6}
+    .forgot-help.visible{display:block}
+    .submit{
+      width:100%;height:50px;margin-top:2px;border:0;border-radius:12px;
+      color:#fff;background:linear-gradient(110deg,#2866c5,#173e83);
+      font-size:14px;font-weight:850;letter-spacing:.01em;cursor:pointer;
+      box-shadow:0 8px 20px rgba(36,87,167,.24);transition:transform .18s,filter .18s;
+    }
+    .submit:hover{transform:translateY(-2px);filter:brightness(1.05)}
+    .register-link{margin-top:20px;text-align:center;color:#64748b;font-size:13px}
+    .register-link a{color:#2457a7;font-weight:850;text-decoration:none}
+    .register-link a:hover{text-decoration:underline}
+    .back-home{display:block;margin-top:18px;text-align:center;color:#64748b;font-size:12px;text-decoration:none}
+    .back-home:hover{color:#2457a7}
+    .security-note{margin:17px 0 0;text-align:center;color:#8793a5;font-size:10px;line-height:1.6}
+    @media(max-width:800px){
+      body{padding:14px}.login-shell{grid-template-columns:1fr;min-height:0}
+      .brand-panel{padding:27px 26px 22px}.brand-heading{margin:28px 0 12px;font-size:32px}
+      .feature-panel{margin-top:21px}.brand-footer{margin-top:26px}
+      .form-panel{padding:32px 26px 28px}
+    }
+    @media(max-width:430px){
+      body{padding:8px}.login-shell{border-radius:18px}.brand-panel{padding:22px}
+      .brand-heading{font-size:28px}.form-panel{padding:27px 19px}
+      .form-panel h2{font-size:26px}.roles{gap:7px}.role{font-size:12px;min-height:70px}
+      .options{align-items:flex-start}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{transition:none!important;scroll-behavior:auto!important}
+    }
+  </style>
+
+  <style>
+    /* Larger desktop login experience */
+    body { padding: 20px !important; }
+    .login-shell {
+      width: min(100%, 1280px) !important;
+      min-height: 740px !important;
+      grid-template-columns: .96fr 1.04fr !important;
+      border-radius: 28px !important;
+    }
+    .brand-panel { padding: 58px 54px 42px !important; }
+    .brand-name { font-size: 21px !important; }
+    .brand-heading {
+      max-width: 510px !important;
+      margin-top: 64px !important;
+      font-size: clamp(38px, 4.2vw, 54px) !important;
+    }
+    .brand-copy { max-width: 500px !important; font-size: 15px !important; }
+    .feature-panel { max-width: 520px !important; padding: 23px 25px !important; }
+    .feature-row { font-size: 13px !important; padding: 12px 0 !important; }
+    .brand-footer { font-size: 12px !important; }
+    .form-panel { padding: 58px clamp(42px, 5vw, 78px) !important; }
+    .eyebrow { font-size: 12px !important; }
+    .form-panel h2 { font-size: clamp(34px, 3vw, 40px) !important; }
+    .intro { font-size: 15px !important; margin-bottom: 29px !important; }
+    .field-label { font-size: 14px !important; }
+    .roles { gap: 12px !important; margin-bottom: 25px !important; }
+    .role { min-height: 88px !important; font-size: 14px !important; }
+    .role .emoji { font-size: 24px !important; }
+    .field { margin: 17px 0 !important; }
+    .field input { height: 56px !important; font-size: 15px !important; }
+    .options { margin: 17px 0 22px !important; }
+    .remember, .forgot { font-size: 13px !important; }
+    .submit { height: 58px !important; font-size: 15px !important; }
+    .register-link { margin-top: 23px !important; font-size: 14px !important; }
+    .back-home { margin-top: 20px !important; font-size: 13px !important; }
+    .security-note { font-size: 11px !important; }
+
+    @media (max-width: 900px) {
+      body { padding: 14px !important; }
+      .login-shell {
+        width: min(100%, 760px) !important;
+        min-height: 0 !important;
+        grid-template-columns: 1fr !important;
+      }
+      .brand-panel { padding: 32px 30px 25px !important; }
+      .brand-heading { margin: 30px 0 14px !important; font-size: 36px !important; }
+      .form-panel { padding: 36px 32px !important; }
+    }
+    @media (max-width: 480px) {
+      body { padding: 8px !important; }
+      .login-shell { border-radius: 18px !important; }
+      .brand-panel { padding: 24px 21px !important; }
+      .brand-heading { font-size: 29px !important; }
+      .form-panel { padding: 28px 20px !important; }
+      .form-panel h2 { font-size: 27px !important; }
+      .roles { gap: 7px !important; }
+      .role { min-height: 72px !important; font-size: 12px !important; }
+      .field input { height: 50px !important; }
+      .submit { height: 52px !important; }
+    }
+  </style>
+
+</head>
+<body>
+  <main class="login-shell">
+    <section class="brand-panel">
+      <div>
+        <div class="brand-name">VIDY<span>AI</span></div>
+        <h1 class="brand-heading">Smarter Learning.<br><span>Better Performance.</span></h1>
+        <p class="brand-copy">
+          Your academic journey, organized in one place. Monitor results,
+          understand your progress and make smarter academic decisions.
+        </p>
+        <div class="feature-panel">
+          <h3>Academic Management Portal</h3>
+          <div class="feature-row"><span>Semester Results</span><strong>Tracking</strong></div>
+          <div class="feature-row"><span>Performance Analysis</span><strong>Insights</strong></div>
+          <div class="feature-row"><span>VIDYAI Academic Assistant</span><strong>Smart Help</strong></div>
+        </div>
+      </div>
+      <div class="brand-footer">
+        Bapatla Engineering College<br>
+        Academic Result Analysis Portal
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <div class="eyebrow">Welcome back</div>
+      <h2>Sign in to your account</h2>
+      <p class="intro">Sign in to access your academic dashboard.</p>
+
+      {% if error %}
+        <div class="alert alert-error" role="alert">{{ error }}</div>
+      {% endif %}
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, msg in messages %}
+          <div class="alert alert-success" role="status">{{ msg }}</div>
+        {% endfor %}
+      {% endwith %}
+
+      {% set selected = request.form.get('role', request.args.get('role', 'student')) %}
+      {% if selected not in ['student', 'faculty', 'admin'] %}
+        {% set selected = 'student' %}
+      {% endif %}
+
+      <form method="POST" action="{{ url_for('login', next=request.args.get('next','')) }}" id="loginForm">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="next" value="{{ request.args.get('next', request.form.get('next','')) }}">
+        <input type="hidden" name="role" id="selectedRole" value="{{ selected }}">
+
+        <label class="field-label">Select your account type</label>
+        <div class="roles" role="group" aria-label="Select account type">
+          <button class="role {{ 'active' if selected == 'student' else '' }}" type="button" data-role="student" aria-pressed="{{ 'true' if selected == 'student' else 'false' }}">
+            <span class="emoji">🎓</span>Student
+          </button>
+          <button class="role {{ 'active' if selected == 'faculty' else '' }}" type="button" data-role="faculty" aria-pressed="{{ 'true' if selected == 'faculty' else 'false' }}">
+            <span class="emoji">👨‍🏫</span>Faculty
+          </button>
+          <button class="role {{ 'active' if selected == 'admin' else '' }}" type="button" data-role="admin" aria-pressed="{{ 'true' if selected == 'admin' else 'false' }}">
+            <span class="emoji">🛡️</span>Admin
+          </button>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="username" id="idLabel">Student Username</label>
+          <input id="username" name="username" type="text"
+                 placeholder="Enter your registration number"
+                 value="{{ request.form.get('username','') }}"
+                 autocomplete="username" required autofocus>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="password">Password</label>
+          <div class="input-wrap">
+            <input class="password-input" id="password" name="password" type="password"
+                   placeholder="Enter your password" autocomplete="current-password" required>
+            <button class="show-password" id="togglePassword" type="button"
+                    aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+        </div>
+
+        <div class="options">
+          <label class="remember">
+            <input type="checkbox" name="remember_me" {% if request.form.get('remember_me') %}checked{% endif %}>
+            <span>Remember me</span>
+          </label>
+          <a class="forgot" href="#password-help" id="forgotLink">Forgot password?</a>
+        </div>
+        <div class="forgot-help" id="password-help" role="note">
+          For a password reset, contact your college system administrator.
+          Self-service password recovery is not enabled on this portal.
+        </div>
+
+        <button class="submit" type="submit">Sign In →</button>
+      </form>
+
+      <div class="register-link">
+        Don't have an account?
+        <a href="{{ url_for('student_register') }}">Register Now</a>
+      </div>
+      <a class="back-home" href="{{ url_for('dashboard') }}">← Back to Home</a>
+      <p class="security-note">
+        Create your student account and sign in immediately after your college details are successfully verified.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const roleInput = document.getElementById("selectedRole");
+      const label = document.getElementById("idLabel");
+      const username = document.getElementById("username");
+      const roleButtons = document.querySelectorAll(".role");
+      const password = document.getElementById("password");
+      const togglePassword = document.getElementById("togglePassword");
+      const forgotLink = document.getElementById("forgotLink");
+      const help = document.getElementById("password-help");
+
+      const roleLabels = {
+        student: "Student Username",
+        faculty: "Faculty ID / Username",
+        admin: "Admin ID / Username"
+      };
+      const placeholders = {
+        student: "Enter your registration number",
+        faculty: "Enter your faculty username",
+        admin: "Enter your admin username"
+      };
+
+      function selectRole(role) {
+        roleInput.value = role;
+        roleButtons.forEach(button => {
+          const active = button.dataset.role === role;
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+        label.textContent = roleLabels[role];
+        username.placeholder = placeholders[role];
+      }
+
+      roleButtons.forEach(button => {
+        button.addEventListener("click", () => selectRole(button.dataset.role));
+      });
+
+      togglePassword.addEventListener("click", () => {
+        const reveal = password.type === "password";
+        password.type = reveal ? "text" : "password";
+        togglePassword.textContent = reveal ? "Hide" : "Show";
+        togglePassword.setAttribute("aria-label", reveal ? "Hide password" : "Show password");
+        togglePassword.setAttribute("aria-pressed", String(reveal));
+      });
+
+      forgotLink.addEventListener("click", event => {
+        event.preventDefault();
+        help.classList.toggle("visible");
+        if (help.classList.contains("visible")) {
+          help.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      });
+
+      selectRole(roleInput.value);
+    })();
+  </script>
+</body>
+</html>

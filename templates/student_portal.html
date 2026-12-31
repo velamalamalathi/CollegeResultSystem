@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>My Academic Dashboard | VIDYAI</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{
+      --navy:#102653;--blue:#2457a7;--blue2:#2866c5;--gold:#d7b45a;
+      --ink:#172b4d;--muted:#66758b;--line:#e2eaf4;--paper:#f3f6fb;
+      --green:#087b58;--red:#b42336;--white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}
+    .topbar{background:linear-gradient(105deg,#102653,#1d4b88);color:#fff;padding:17px clamp(18px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 7px 24px rgba(16,38,83,.15)}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:43px;height:43px;object-fit:contain;background:#fff;padding:4px;border-radius:50%}
+    .brand strong{display:block;font-size:17px;letter-spacing:.01em}
+    .brand small{display:block;margin-top:3px;color:#dce8fa;font-size:11px;letter-spacing:.08em}
+    .top-actions{display:flex;align-items:center;gap:10px}
+    .top-actions a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;padding:10px 13px;border:1px solid #ffffff44;border-radius:10px}
+    .top-actions button{color:#fff;background:#ffffff18;border:1px solid #ffffff44;border-radius:10px;padding:10px 13px;font-weight:750;cursor:pointer}
+    .page{width:min(1320px,calc(100% - 36px));margin:28px auto 50px}
+    .welcome{padding:27px 30px;border-radius:20px;color:#fff;background:linear-gradient(100deg,rgba(12,35,77,.97),rgba(36,87,167,.85)),url("{{ url_for('static', filename='images/bec-main-building.webp') }}") center/cover;box-shadow:0 14px 35px rgba(16,38,83,.14)}
+    .kicker{color:#f2d78f;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+    .welcome h1{font-size:clamp(24px,3vw,35px);margin:9px 0 7px;letter-spacing:-.03em}
+    .welcome p{margin:0;color:#e6effd;font-size:13px;line-height:1.7}
+    .profile-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:19px}
+    .profile-item{padding:14px 15px;border:1px solid #ffffff2e;background:#ffffff12;border-radius:13px;min-width:0}
+    .profile-item span{display:block;color:#cbdcf5;font-size:10px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+    .profile-item strong{display:block;color:#fff;font-size:13px;overflow-wrap:anywhere}
+    .section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}
+    .section-title h2{margin:0;color:#14294d;font-size:19px}
+    .section-title p{margin:4px 0 0;color:var(--muted);font-size:12px}
+    .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .metric{padding:19px 20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 23px rgba(16,38,83,.045)}
+    .metric span{display:block;color:#6b7b91;font-size:11px;font-weight:750;margin-bottom:9px}
+    .metric strong{display:block;color:#2457a7;font-size:27px;letter-spacing:-.03em}
+    .metric small{display:block;margin-top:5px;color:#8290a3;font-size:10px;line-height:1.45}
+    .chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .chart-card{padding:20px;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 23px rgba(16,38,83,.045);min-width:0}
+    .chart-card h3{margin:0 0 4px;font-size:14px;color:#203858}
+    .chart-card p{margin:0 0 13px;color:#7b899d;font-size:11px}
+    .canvas-wrap{height:260px;position:relative}
+    .table-card{margin-top:17px;padding:20px;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 23px rgba(16,38,83,.045)}
+    .table-scroll{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;min-width:720px}
+    th{padding:12px 13px;text-align:left;background:#183b73;color:#fff;font-size:11px;white-space:nowrap}
+    td{padding:12px 13px;border-bottom:1px solid #edf1f6;color:#34445c;font-size:12px;white-space:nowrap}
+    tbody tr:nth-child(even){background:#f8faff}
+    .pill{display:inline-block;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:850}
+    .pill.pass{background:#e8f8ef;color:#087b58}
+    .pill.fail{background:#fff0f1;color:#b42336}
+    .pill.neutral{background:#edf2f8;color:#52627a}
+    details{padding:0}
+    details summary{cursor:pointer;color:#2457a7;font-weight:750}
+    .subject-table{margin-top:10px;min-width:650px}
+    .subject-table th{background:#eaf1fb;color:#29466e}
+    .subject-table td{font-size:11px}
+    .subject-title{display:block;color:#243d60;font-weight:750;white-space:normal;min-width:180px;max-width:360px;line-height:1.45}
+    .subject-code{display:block;margin-top:3px;color:#7b899d;font-size:9px;font-weight:650;white-space:normal}
+    .empty{padding:28px;text-align:center;color:#718096;background:#fff;border:1px dashed #d4deeb;border-radius:14px}
+    .notice{margin-top:15px;padding:12px 14px;border-radius:11px;background:#fff8e7;color:#785516;border:1px solid #f0dfb3;font-size:11px;line-height:1.6}
+    .footer{text-align:center;color:#8290a3;font-size:11px;margin:25px 0 0}
+    @media(max-width:900px){.profile-grid,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.chart-grid{grid-template-columns:1fr}}
+    @media(max-width:520px){.page{width:calc(100% - 22px);margin-top:14px}.topbar{padding:13px}.brand strong{font-size:14px}.brand small{font-size:9px}.top-actions a{display:none}.welcome{padding:21px}.profile-grid,.metrics{grid-template-columns:1fr 1fr;gap:9px}.profile-item{padding:11px}.metric{padding:15px}.metric strong{font-size:23px}.chart-card,.table-card{padding:14px}.canvas-wrap{height:230px}.section-title h2{font-size:17px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="{{ url_for('static', filename='images/bec-emblem.webp') }}" alt="College emblem">
+      <div><strong>VIDYAI</strong><small>STUDENT ACADEMIC PORTAL</small></div>
+    </div>
+    <div class="top-actions">
+      <a href="{{ url_for('change_password') }}">Change password</a>
+      <form method="POST" action="{{ url_for('logout') }}" style="margin:0">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button type="submit">Sign out</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="welcome">
+      <div class="kicker">Your academic overview</div>
+      <h1>Welcome, {{ student.student_name }} 👋</h1>
+      <p>Here is your personal academic profile, semester results and performance progress.</p>
+      <div class="profile-grid">
+        <div class="profile-item"><span>Student name</span><strong>{{ student.student_name }}</strong></div>
+        <div class="profile-item"><span>Registration number</span><strong>{{ student.regdno }}</strong></div>
+        <div class="profile-item"><span>Department</span><strong>{{ student.department }}</strong></div>
+        <div class="profile-item"><span>Admission type</span><strong>{{ student.admission_type }}</strong></div>
+        <div class="profile-item"><span>Email address</span><strong>{{ student.email or 'Not provided' }}</strong></div>
+        <div class="profile-item"><span>Department code</span><strong>{{ student.branch or 'Not available' }}</strong></div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <div><h2>Academic Summary</h2><p>Calculated from your recorded academic results.</p></div>
+    </div>
+    <section class="metrics">
+      <div class="metric">
+        <span>Recorded semesters</span>
+        <strong>{{ results|length }}</strong>
+        <small>Semesters with an SGPA record</small>
+      </div>
+      <div class="metric">
+        <span>Average recorded SGPA</span>
+        <strong>{{ '%.3f'|format(average_sgpa) if average_sgpa is not none else '—' }}</strong>
+        <small>Simple average; not official credit-weighted CGPA</small>
+      </div>
+      <div class="metric">
+        <span>Subject pass percentage</span>
+        <strong>{{ '%.2f'|format(overall_subject_pass_percentage) ~ '%' if overall_subject_pass_percentage is not none else '—' }}</strong>
+        <small>{{ total_passed }} passed from {{ total_subjects }} counted subject records</small>
+      </div>
+      <div class="metric">
+        <span>Subjects not passed</span>
+        <strong>{{ total_failed }}</strong>
+        <small>{{ semesters_passed }} semester(s) with no recorded failed subjects</small>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <div><h2>Your Performance Graphs</h2><p>Semester-wise trends based only on your own results.</p></div>
+    </div>
+    {% if results %}
+      <section class="chart-grid">
+        <div class="chart-card">
+          <h3>Semester SGPA Trend</h3>
+          <p>Your recorded SGPA across semesters (scale 0–10).</p>
+          <div class="canvas-wrap"><canvas id="sgpaChart" aria-label="Semester SGPA trend chart"></canvas></div>
+        </div>
+        {% if subject_table_available and total_subjects > 0 %}
+        <div class="chart-card">
+          <h3>Subject Pass Percentage</h3>
+          <p>Passed credit-bearing subjects divided by all counted subject records.</p>
+          <div class="canvas-wrap"><canvas id="passChart" aria-label="Semester subject pass percentage chart"></canvas></div>
+        </div>
+        {% else %}
+        <div class="chart-card">
+          <h3>Subject performance</h3>
+          <div class="empty">Subject-level results are not available yet. Your SGPA graph is ready; contact your administrator if subject records should be displayed.</div>
+        </div>
+        {% endif %}
+      </section>
+    {% else %}
+      <div class="empty">No semester SGPA records are available for your account yet.</div>
+    {% endif %}
+
+    <div class="section-title">
+      <div><h2>Semester-wise Results</h2><p>Expand a semester to view its imported subject marks and grade points.</p></div>
+    </div>
+    {% if results %}
+    <section class="table-card">
+      <div class="table-scroll">
+        <table>
+          <thead><tr>
+            <th>Semester</th><th>SGPA</th><th>Subjects</th><th>Passed</th><th>Not passed</th><th>Subject pass %</th><th>Semester status</th><th>Details</th>
+          </tr></thead>
+          <tbody>
+          {% for row in results %}
+            <tr>
+              <td><strong>{{ row.semester_code }}</strong></td>
+              <td>{{ '%.3f'|format(row.sgpa) if row.sgpa is not none else '—' }}</td>
+              <td>{{ row.total_subjects if row.total_subjects else '—' }}</td>
+              <td>{{ row.passed_subjects if row.total_subjects else '—' }}</td>
+              <td>{{ row.failed_subjects if row.total_subjects else '—' }}</td>
+              <td>{{ '%.2f'|format(row.subject_pass_percentage) ~ '%' if row.subject_pass_percentage is not none else '—' }}</td>
+              <td>
+                {% if row.semester_pass_status == 'PASS' %}<span class="pill pass">Passed all recorded subjects</span>
+                {% elif row.semester_pass_status == 'NOT PASSED' %}<span class="pill fail">Has not-passed subject(s)</span>
+                {% else %}<span class="pill neutral">Subject details unavailable</span>{% endif %}
+              </td>
+              <td>
+                {% if row.subjects %}
+                  <details><summary>View marks ({{ row.subjects|length }})</summary>
+                    <div class="table-scroll">
+                      <table class="subject-table">
+                        <thead><tr><th>Subject / slot</th><th>Internal</th><th>External</th><th>Total</th><th>Credits</th><th>GP</th><th>Status</th></tr></thead>
+                        <tbody>
+                        {% for subject in row.subjects %}
+                          <tr>
+                            <td>
+                              {% if subject.mapped_subject_name %}
+                                <span class="subject-title">{{ subject.mapped_subject_name }}</span>
+                                {% if subject.mapped_subject_code %}<span class="subject-code">{{ subject.mapped_subject_code }}</span>{% endif %}
+                              {% else %}
+                                <span class="subject-title">Subject slot {{ subject.subject_slot }}</span>
+                                {% if subject_catalogue_available %}<span class="subject-code">Subject name not verified yet</span>{% endif %}
+                              {% endif %}
+                            </td>
+                            <td>{{ subject.internal_marks if subject.internal_marks is not none else '—' }}</td>
+                            <td>{{ subject.external_marks if subject.external_marks is not none else (subject.external_status or '—') }}</td>
+                            <td>{{ subject.total_marks if subject.total_marks is not none else '—' }}</td>
+                            <td>{{ subject.credits }}</td>
+                            <td>{{ subject.grade_point }}</td>
+                            <td>{% if subject.result_status == 'PASS' %}<span class="pill pass">PASS</span>{% else %}<span class="pill fail">NOT PASSED</span>{% endif %}</td>
+                          </tr>
+                        {% endfor %}
+                        </tbody>
+                      </table>
+                    </div>
+                  </details>
+                {% else %}—{% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% else %}
+      <div class="empty">Your semester results will appear here when they are available in the college records.</div>
+    {% endif %}
+
+    {% if not subject_table_available %}
+      <div class="notice">Your semester SGPA records are available, but the subject-results table has not been found. Ask the administrator to complete the subject-results import to display internal marks, external marks and subject pass status.</div>
+    {% elif subject_catalogue_available %}
+      <div class="notice">Subject names and codes appear only for result slots verified by the administrator. Other rows retain their generic slot labels until the mapping is verified.</div>
+    {% endif %}
+    <p class="footer">VIDYAI · Bapatla Engineering College · Your academic data is visible only to your signed-in account.</p>
+  </main>
+
+  {% if results %}
+  <script>
+    const semesterLabels = {{ chart_labels|tojson }};
+    const sgpaValues = {{ sgpa_values|tojson }};
+    const passRateValues = {{ pass_rate_values|tojson }};
+    const commonOptions = {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { grid: { display: false }, ticks: { color: "#65758b" } },
+        y: { beginAtZero: true, grid: { color: "#edf1f6" }, ticks: { color: "#65758b" } }
+      }
+    };
+
+    const sgpaCanvas = document.getElementById("sgpaChart");
+    if (sgpaCanvas) {
+      new Chart(sgpaCanvas, {
+        type: "line",
+        data: {
+          labels: semesterLabels,
+          datasets: [{
+            label: "SGPA",
+            data: sgpaValues,
+            borderColor: "#2457a7",
+            backgroundColor: "rgba(36,87,167,.13)",
+            fill: true,
+            tension: .32,
+            spanGaps: false,
+            pointRadius: 5,
+            pointHoverRadius: 7
+          }]
+        },
+        options: {
+          ...commonOptions,
+          scales: {
+            ...commonOptions.scales,
+            y: { ...commonOptions.scales.y, min: 0, max: 10, title: { display: true, text: "SGPA" } }
+          }
+        }
+      });
+    }
+
+    const passCanvas = document.getElementById("passChart");
+    if (passCanvas) {
+      new Chart(passCanvas, {
+        type: "bar",
+        data: {
+          labels: semesterLabels,
+          datasets: [{
+            label: "Subject pass %",
+            data: passRateValues,
+            backgroundColor: "#2f9a78",
+            borderRadius: 7,
+            maxBarThickness: 48
+          }]
+        },
+        options: {
+          ...commonOptions,
+          scales: {
+            ...commonOptions.scales,
+            y: { ...commonOptions.scales.y, min: 0, max: 100, title: { display: true, text: "Pass percentage" } }
+          }
+        }
+      });
+    }
+  </script>
+  {% endif %}
+</body>
+</html>

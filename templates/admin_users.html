@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Accounts | VIDYAI</title>
+<style>
+:root{--navy:#102653;--blue:#2457a7;--paper:#f3f6fb;--line:#e2eaf4;--ink:#172b4d;--muted:#68788e;--green:#087b58;--red:#b42336}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.top{background:linear-gradient(105deg,#102653,#1d4b88);padding:17px clamp(18px,4vw,52px);display:flex;align-items:center;justify-content:space-between;gap:15px;color:#fff;box-shadow:0 6px 22px #10265322}
+.top strong{font-size:16px}.top-links{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.top a{color:#fff;text-decoration:none;font-size:12px;font-weight:750;border:1px solid #ffffff44;padding:10px 13px;border-radius:10px}
+.wrap{width:min(1450px,calc(100% - 36px));margin:30px auto 50px}
+h1{margin:0 0 8px;font-size:clamp(27px,3vw,36px);letter-spacing:-.035em}
+.intro{margin:0 0 20px;color:var(--muted);font-size:13px;line-height:1.7;max-width:1000px}
+.flash{padding:12px 15px;border-radius:11px;margin:12px 0;font-size:13px;line-height:1.5}
+.flash.success{background:#eaf8f0;color:#08724e;border:1px solid #bde8d2}
+.flash.error{background:#fff0f1;color:#a51d2d;border:1px solid #f4c6cd}
+.workflow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#eaf2ff;border:1px solid #d5e4f8;padding:15px 17px;border-radius:13px;margin:18px 0 22px;color:#244b7c;font-size:12px;line-height:1.6}
+.workflow strong{color:#163e77}
+.layout{display:grid;grid-template-columns:minmax(290px,360px) minmax(0,1fr);gap:20px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 9px 27px #1026530b;overflow:hidden}
+.card-head{padding:19px 21px 13px;border-bottom:1px solid #edf1f6}
+.card-head h2{margin:0;color:#18365f;font-size:18px}
+.card-head p{margin:6px 0 0;color:#77869b;font-size:11px;line-height:1.55}
+.card-body{padding:20px 21px}
+.field{margin-bottom:15px}.field label{display:block;margin-bottom:7px;font-size:12px;font-weight:800;color:#2b405f}
+.field input,.field select,.filters input,.filters select{width:100%;height:45px;border:1px solid #d7e1ee;border-radius:10px;padding:0 12px;background:#fbfdff;color:#203653;font:inherit;font-size:13px}
+.field input:focus,.field select:focus,.filters input:focus,.filters select:focus{outline:none;border-color:#3973c9;box-shadow:0 0 0 3px #3973c91a}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 15px;border:0;border-radius:10px;color:#fff;background:linear-gradient(135deg,#2866c5,#173e83);font-size:12px;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 5px 14px #183b7320}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn.small{min-height:34px;padding:8px 12px;font-size:11px}
+.btn.danger{background:linear-gradient(135deg,#b94151,#98283a)}
+.btn.enable{background:linear-gradient(135deg,#15966c,#087653)}
+.full{width:100%}
+.hint{margin-top:13px;padding:12px 13px;background:#eff6ff;border:1px solid #d7e7fb;color:#345b89;border-radius:11px;font-size:11px;line-height:1.6}
+.filters{display:grid;grid-template-columns:minmax(200px,1fr) minmax(150px,210px) minmax(130px,170px) auto;gap:10px;padding:17px 20px 10px}
+.account-count{padding:0 20px 12px;color:#718096;font-size:11px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:750px}
+th{padding:12px 13px;text-align:left;background:#183b73;color:#fff;font-size:11px;white-space:nowrap}
+td{padding:12px 13px;border-bottom:1px solid #edf1f6;color:#34445c;font-size:12px;vertical-align:middle}
+tbody tr:nth-child(even){background:#f8faff}tbody tr:hover{background:#eff5ff}
+.muted{display:block;color:#7d8ba0;font-size:10px;margin-top:4px}
+.status{display:inline-block;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:850}
+.status.active{background:#e7f8ef;color:#087b58}.status.disabled{background:#fff0f1;color:#b42336}
+.empty{padding:25px;text-align:center;color:#74839a;font-size:12px}
+.footer{text-align:center;margin-top:22px;color:#8a97a8;font-size:10px}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}}
+@media(max-width:700px){.wrap{width:calc(100% - 22px);margin:18px auto 35px}.top{padding:14px}.filters{grid-template-columns:1fr 1fr;padding:14px}.card-body{padding:16px}.card-head{padding:16px}.top strong{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <strong>VIDYAI · Account Administration</strong>
+  <div class="top-links">
+    <a href="{{ url_for('admin_subject_mapping') }}">Subject Slot Mapping</a>
+    <a href="{{ url_for('dashboard') }}">← Back to dashboard</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Manage User Accounts</h1>
+  <p class="intro">
+    Students register themselves from the public VIDYAI welcome page and can sign in immediately.
+    Use this page to create Admin or Faculty accounts and manage all existing accounts.
+  </p>
+
+  {% if message %}<div class="flash success">{{ message }}</div>{% endif %}
+  {% if error %}<div class="flash error">{{ error }}</div>{% endif %}
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for category, msg in messages %}
+      <div class="flash {{ 'error' if category == 'error' else 'success' }}">{{ msg }}</div>
+    {% endfor %}
+  {% endwith %}
+
+  <div class="workflow">
+    <span><strong>Student:</strong> Register → Account created immediately → Student Login → Personal results dashboard.</span>
+    <span><strong>Admin:</strong> Creates Admin/Faculty accounts and can enable or disable existing accounts.</span>
+  </div>
+
+  <div class="layout">
+    <section class="card">
+      <div class="card-head">
+        <h2>Create Admin / Faculty Account</h2>
+        <p>Student accounts are created by the students themselves on the public Registration page.</p>
+      </div>
+      <div class="card-body">
+        <form method="POST" action="{{ url_for('manage_users') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <div class="field">
+            <label for="role">Account type</label>
+            <select name="role" id="role" required>
+              <option value="">Choose account type</option>
+              <option value="admin">Admin</option>
+              <option value="faculty">Faculty</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="username">Username</label>
+            <input name="username" id="username" minlength="3" maxlength="80" placeholder="Enter username" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input name="password" id="password" type="password" minlength="8" placeholder="At least 8 characters" required>
+          </div>
+          <div class="field" id="branchField" hidden>
+            <label for="branch">Faculty department</label>
+            <select name="branch" id="branch">
+              <option value="">Select department</option>
+              {% for code, name in departments.items() %}
+                <option value="{{ code }}">{{ name }} ({{ code }})</option>
+              {% endfor %}
+            </select>
+          </div>
+          <button class="btn full" type="submit">Create Account</button>
+        </form>
+        <div class="hint">If a student already appears in Existing Accounts, they should use Student Login. Do not register the same student again.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Existing Accounts</h2>
+        <p>Student accounts created through self-registration appear here automatically, together with Admin and Faculty accounts.</p>
+      </div>
+      <div class="filters">
+        <input type="search" id="accountSearch" placeholder="Search username, student ID, name, email...">
+        <select id="departmentFilter">
+          <option value="">All Departments</option>
+          {% for code, name in departments.items() %}
+            <option value="{{ code }}">{{ code }} – {{ name }}</option>
+          {% endfor %}
+        </select>
+        <select id="roleFilter">
+          <option value="">All Roles</option>
+          <option value="admin">Admin</option>
+          <option value="faculty">Faculty</option>
+          <option value="student">Student</option>
+        </select>
+        <button class="btn" type="button" id="clearFilters">Clear</button>
+      </div>
+      <div class="account-count" id="accountCount">Showing {{ users|length }} accounts</div>
+      {% if users %}
+      <div class="table-wrap">
+        <table id="accountsTable">
+          <thead><tr><th>Username</th><th>Role</th><th>Department / Student</th><th>Email</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+          {% for u in users %}
+            <tr data-search="{{ (u.username ~ ' ' ~ (u.regdno or '') ~ ' ' ~ (u.student_name or '') ~ ' ' ~ (u.email or ''))|lower }}"
+                data-branch="{{ u.branch or '' }}" data-role="{{ u.role|lower }}">
+              <td><strong>{{ u.username }}</strong></td>
+              <td>{{ u.role|title }}</td>
+              <td>
+                {% if u.role == 'student' %}
+                  {{ u.regdno or 'Unlinked' }} · {{ u.student_name or '' }}
+                  {% if u.branch %}<span class="muted">{{ departments.get(u.branch,u.branch) }}</span>{% endif %}
+                {% elif u.role == 'faculty' %}
+                  {{ departments.get(u.branch,u.branch or 'Not assigned') }}
+                {% else %}All departments{% endif %}
+              </td>
+              <td>{{ u.email or '—' }}</td>
+              <td>{% if u.is_active %}<span class="status active">Active</span>{% else %}<span class="status disabled">Disabled</span>{% endif %}</td>
+              <td>
+                {% if u.user_id != session.get('user_id') %}
+                  <form method="POST" action="{{ url_for('toggle_user', user_id=u.user_id) }}" onsubmit="return confirm('Change this account status?');">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <button class="btn small {{ 'danger' if u.is_active else 'enable' }}" type="submit">{{ 'Disable' if u.is_active else 'Enable' }}</button>
+                  </form>
+                {% else %}<span class="muted">Current account</span>{% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}<div class="empty">No accounts found yet.</div>{% endif %}
+      <div class="empty" id="noMatches" hidden>No matching accounts found.</div>
+    </section>
+  </div>
+  <p class="footer">VIDYAI · Bapatla Engineering College · Account administration</p>
+</main>
+
+<script>
+(() => {
+  const role = document.getElementById("role");
+  const branchField = document.getElementById("branchField");
+  const branch = document.getElementById("branch");
+  function updateRoleFields() {
+    const isFaculty = role.value === "faculty";
+    branchField.hidden = !isFaculty;
+    branch.required = isFaculty;
+    if (!isFaculty) branch.value = "";
+  }
+  role.addEventListener("change", updateRoleFields);
+  updateRoleFields();
+
+  const search = document.getElementById("accountSearch");
+  const department = document.getElementById("departmentFilter");
+  const roleFilter = document.getElementById("roleFilter");
+  const clear = document.getElementById("clearFilters");
+  const rows = Array.from(document.querySelectorAll("#accountsTable tbody tr"));
+  const count = document.getElementById("accountCount");
+  const noMatches = document.getElementById("noMatches");
+
+  function filterAccounts() {
+    const q = search.value.trim().toLowerCase();
+    const dept = department.value;
+    const selectedRole = roleFilter.value;
+    let visible = 0;
+    rows.forEach(row => {
+      const match = row.dataset.search.includes(q)
+        && (!dept || row.dataset.branch === dept)
+        && (!selectedRole || row.dataset.role === selectedRole);
+      row.hidden = !match;
+      if (match) visible++;
+    });
+    count.textContent = `Showing ${visible} of ${rows.length} accounts`;
+    noMatches.hidden = visible !== 0;
+  }
+  [search, department, roleFilter].forEach(el => {
+    el.addEventListener("input", filterAccounts);
+    el.addEventListener("change", filterAccounts);
+  });
+  clear.addEventListener("click", () => {
+    search.value = "";
+    department.value = "";
+    roleFilter.value = "";
+    filterAccounts();
+  });
+})();
+</script>
+</body>
+</html>
